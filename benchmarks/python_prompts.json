@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "alg_001",
+    "category": "algorithms",
+    "function_name": "binary_search",
+    "task": "Write a Python function `binary_search`: Return the index of target in sorted list arr, or -1 if not found.",
+    "signature": "def binary_search(arr, target):",
+    "docstring": "Return the index of target in sorted list arr, or -1 if not found.",
+    "prompt": "# Task: Write a Python function `binary_search`: Return the index of target in sorted list arr, or -1 if not found.\n# Solution:\ndef binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+    "raw_prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n"
+  },
+  {
+    "id": "alg_002",
+    "category": "algorithms",
+    "function_name": "lower_bound",
+    "task": "Write a Python function `lower_bound`: Return the first index in sorted list arr where value is >= target.",
+    "signature": "def lower_bound(arr, target):",
+    "docstring": "Return the first index in sorted list arr where value is >= target.",
+    "prompt": "# Task: Write a Python function `lower_bound`: Return the first index in sorted list arr where value is >= target.\n# Solution:\ndef lower_bound(arr, target):\n    \"\"\"Return the first index in sorted list arr where value is >= target.\"\"\"\n",
+    "raw_prompt": "def lower_bound(arr, target):\n    \"\"\"Return the first index in sorted list arr where value is >= target.\"\"\"\n"
+  },
+  {
+    "id": "alg_003",
+    "category": "algorithms",
+    "function_name": "upper_bound",
+    "task": "Write a Python function `upper_bound`: Return the first index in sorted list arr where value is > target.",
+    "signature": "def upper_bound(arr, target):",
+    "docstring": "Return the first index in sorted list arr where value is > target.",
+    "prompt": "# Task: Write a Python function `upper_bound`: Return the first index in sorted list arr where value is > target.\n# Solution:\ndef upper_bound(arr, target):\n    \"\"\"Return the first index in sorted list arr where value is > target.\"\"\"\n",
+    "raw_prompt": "def upper_bound(arr, target):\n    \"\"\"Return the first index in sorted list arr where value is > target.\"\"\"\n"
+  },
+  {
+    "id": "alg_004",
+    "category": "algorithms",
+    "function_name": "bubble_sort",
+    "task": "Write a Python function `bubble_sort`: Return a new list with elements of arr sorted in ascending order using bubble sort.",
+    "signature": "def bubble_sort(arr):",
+    "docstring": "Return a new list with elements of arr sorted in ascending order using bubble sort.",
+    "prompt": "# Task: Write a Python function `bubble_sort`: Return a new list with elements of arr sorted in ascending order using bubble sort.\n# Solution:\ndef bubble_sort(arr):\n    \"\"\"Return a new list with elements of arr sorted in ascending order using bubble sort.\"\"\"\n",
+    "raw_prompt": "def bubble_sort(arr):\n    \"\"\"Return a new list with elements of arr sorted in ascending order using bubble sort.\"\"\"\n"
+  },
+  {
+    "id": "alg_005",
+    "category": "algorithms",
+    "function_name": "insertion_sort",
+    "task": "Write a Python function `insertion_sort`: Sort list arr in ascending order using insertion sort and return it.",
+    "signature": "def insertion_sort(arr):",
+    "docstring": "Sort list arr in ascending order using insertion sort and return it.",
+    "prompt": "# Task: Write a Python function `insertion_sort`: Sort list arr in ascending order using insertion sort and return it.\n# Solution:\ndef insertion_sort(arr):\n    \"\"\"Sort list arr in ascending order using insertion sort and return it.\"\"\"\n",
+    "raw_prompt": "def insertion_sort(arr):\n    \"\"\"Sort list arr in ascending order using insertion sort and return it.\"\"\"\n"
+  },
+  {
+    "id": "alg_006",
+    "category": "algorithms",
+    "function_name": "selection_sort",
+    "task": "Write a Python function `selection_sort`: Sort list arr in ascending order using selection sort and return it.",
+    "signature": "def selection_sort(arr):",
+    "docstring": "Sort list arr in ascending order using selection sort and return it.",
+    "prompt": "# Task: Write a Python function `selection_sort`: Sort list arr in ascending order using selection sort and return it.\n# Solution:\ndef selection_sort(arr):\n    \"\"\"Sort list arr in ascending order using selection sort and return it.\"\"\"\n",
+    "raw_prompt": "def selection_sort(arr):\n    \"\"\"Sort list arr in ascending order using selection sort and return it.\"\"\"\n"
+  },
+  {
+    "id": "alg_007",
+    "category": "algorithms",
+    "function_name": "counting_sort",
+    "task": "Write a Python function `counting_sort`: Sort a list of non-negative integers using counting sort.",
+    "signature": "def counting_sort(arr):",
+    "docstring": "Sort a list of non-negative integers using counting sort.",
+    "prompt": "# Task: Write a Python function `counting_sort`: Sort a list of non-negative integers using counting sort.\n# Solution:\ndef counting_sort(arr):\n    \"\"\"Sort a list of non-negative integers using counting sort.\"\"\"\n",
+    "raw_prompt": "def counting_sort(arr):\n    \"\"\"Sort a list of non-negative integers using counting sort.\"\"\"\n"
+  },
+  {
+    "id": "alg_008",
+    "category": "algorithms",
+    "function_name": "two_sum",
+    "task": "Write a Python function `two_sum`: Return indices of two numbers in nums that add up to target, or None.",
+    "signature": "def two_sum(nums, target):",
+    "docstring": "Return indices of two numbers in nums that add up to target, or None.",
+    "prompt": "# Task: Write a Python function `two_sum`: Return indices of two numbers in nums that add up to target, or None.\n# Solution:\ndef two_sum(nums, target):\n    \"\"\"Return indices of two numbers in nums that add up to target, or None.\"\"\"\n",
+    "raw_prompt": "def two_sum(nums, target):\n    \"\"\"Return indices of two numbers in nums that add up to target, or None.\"\"\"\n"
+  },
+  {
+    "id": "alg_009",
+    "category": "algorithms",
+    "function_name": "three_sum_zero",
+    "task": "Write a Python function `three_sum_zero`: Return all unique sorted triplets in nums that sum to zero.",
+    "signature": "def three_sum_zero(nums):",
+    "docstring": "Return all unique sorted triplets in nums that sum to zero.",
+    "prompt": "# Task: Write a Python function `three_sum_zero`: Return all unique sorted triplets in nums that sum to zero.\n# Solution:\ndef three_sum_zero(nums):\n    \"\"\"Return all unique sorted triplets in nums that sum to zero.\"\"\"\n",
+    "raw_prompt": "def three_sum_zero(nums):\n    \"\"\"Return all unique sorted triplets in nums that sum to zero.\"\"\"\n"
+  },
+  {
+    "id": "alg_010",
+    "category": "algorithms",
+    "function_name": "max_subarray_sum",
+    "task": "Write a Python function `max_subarray_sum`: Return the maximum sum of any contiguous non-empty subarray (Kadane's algorithm).",
+    "signature": "def max_subarray_sum(nums):",
+    "docstring": "Return the maximum sum of any contiguous non-empty subarray (Kadane's algorithm).",
+    "prompt": "# Task: Write a Python function `max_subarray_sum`: Return the maximum sum of any contiguous non-empty subarray (Kadane's algorithm).\n# Solution:\ndef max_subarray_sum(nums):\n    \"\"\"Return the maximum sum of any contiguous non-empty subarray (Kadane's algorithm).\"\"\"\n",
+    "raw_prompt": "def max_subarray_sum(nums):\n    \"\"\"Return the maximum sum of any contiguous non-empty subarray (Kadane's algorithm).\"\"\"\n"
+  },
+  {
+    "id": "alg_011",
+    "category": "algorithms",
+    "function_name": "merge_intervals",
+    "task": "Write a Python function `merge_intervals`: Merge all overlapping [start, end] intervals and return sorted merged intervals.",
+    "signature": "def merge_intervals(intervals):",
+    "docstring": "Merge all overlapping [start, end] intervals and return sorted merged intervals.",
+    "prompt": "# Task: Write a Python function `merge_intervals`: Merge all overlapping [start, end] intervals and return sorted merged intervals.\n# Solution:\ndef merge_intervals(intervals):\n    \"\"\"Merge all overlapping [start, end] intervals and return sorted merged intervals.\"\"\"\n",
+    "raw_prompt": "def merge_intervals(intervals):\n    \"\"\"Merge all overlapping [start, end] intervals and return sorted merged intervals.\"\"\"\n"
+  },
+  {
+    "id": "alg_012",
+    "category": "algorithms",
+    "function_name": "longest_increasing_subsequence",
+    "task": "Write a Python function `longest_increasing_subsequence`: Return the length of the longest strictly increasing subsequence in nums.",
+    "signature": "def longest_increasing_subsequence(nums):",
+    "docstring": "Return the length of the longest strictly increasing subsequence in nums.",
+    "prompt": "# Task: Write a Python function `longest_increasing_subsequence`: Return the length of the longest strictly increasing subsequence in nums.\n# Solution:\ndef longest_increasing_subsequence(nums):\n    \"\"\"Return the length of the longest strictly increasing subsequence in nums.\"\"\"\n",
+    "raw_prompt": "def longest_increasing_subsequence(nums):\n    \"\"\"Return the length of the longest strictly increasing subsequence in nums.\"\"\"\n"
+  },
+  {
+    "id": "alg_013",
+    "category": "algorithms",
+    "function_name": "knapsack_01",
+    "task": "Write a Python function `knapsack_01`: Return the maximum total value achievable within capacity for 0/1 knapsack.",
+    "signature": "def knapsack_01(weights, values, capacity):",
+    "docstring": "Return the maximum total value achievable within capacity for 0/1 knapsack.",
+    "prompt": "# Task: Write a Python function `knapsack_01`: Return the maximum total value achievable within capacity for 0/1 knapsack.\n# Solution:\ndef knapsack_01(weights, values, capacity):\n    \"\"\"Return the maximum total value achievable within capacity for 0/1 knapsack.\"\"\"\n",
+    "raw_prompt": "def knapsack_01(weights, values, capacity):\n    \"\"\"Return the maximum total value achievable within capacity for 0/1 knapsack.\"\"\"\n"
+  },
+  {
+    "id": "alg_014",
+    "category": "algorithms",
+    "function_name": "coin_change_min",
+    "task": "Write a Python function `coin_change_min`: Return the minimum number of coins needed to make amount, or -1 if impossible.",
+    "signature": "def coin_change_min(coins, amount):",
+    "docstring": "Return the minimum number of coins needed to make amount, or -1 if impossible.",
+    "prompt": "# Task: Write a Python function `coin_change_min`: Return the minimum number of coins needed to make amount, or -1 if impossible.\n# Solution:\ndef coin_change_min(coins, amount):\n    \"\"\"Return the minimum number of coins needed to make amount, or -1 if impossible.\"\"\"\n",
+    "raw_prompt": "def coin_change_min(coins, amount):\n    \"\"\"Return the minimum number of coins needed to make amount, or -1 if impossible.\"\"\"\n"
+  },
+  {
+    "id": "alg_015",
+    "category": "algorithms",
+    "function_name": "edit_distance",
+    "task": "Write a Python function `edit_distance`: Return the minimum Levenshtein edit distance between word1 and word2.",
+    "signature": "def edit_distance(word1, word2):",
+    "docstring": "Return the minimum Levenshtein edit distance between word1 and word2.",
+    "prompt": "# Task: Write a Python function `edit_distance`: Return the minimum Levenshtein edit distance between word1 and word2.\n# Solution:\ndef edit_distance(word1, word2):\n    \"\"\"Return the minimum Levenshtein edit distance between word1 and word2.\"\"\"\n",
+    "raw_prompt": "def edit_distance(word1, word2):\n    \"\"\"Return the minimum Levenshtein edit distance between word1 and word2.\"\"\"\n"
+  },
+  {
+    "id": "alg_016",
+    "category": "algorithms",
+    "function_name": "longest_common_subsequence",
+    "task": "Write a Python function `longest_common_subsequence`: Return the length of the longest common subsequence of strings s1 and s2.",
+    "signature": "def longest_common_subsequence(s1, s2):",
+    "docstring": "Return the length of the longest common subsequence of strings s1 and s2.",
+    "prompt": "# Task: Write a Python function `longest_common_subsequence`: Return the length of the longest common subsequence of strings s1 and s2.\n# Solution:\ndef longest_common_subsequence(s1, s2):\n    \"\"\"Return the length of the longest common subsequence of strings s1 and s2.\"\"\"\n",
+    "raw_prompt": "def longest_common_subsequence(s1, s2):\n    \"\"\"Return the length of the longest common subsequence of strings s1 and s2.\"\"\"\n"
+  },
+  {
+    "id": "alg_017",
+    "category": "algorithms",
+    "function_name": "bfs_shortest_path",
+    "task": "Write a Python function `bfs_shortest_path`: Return the shortest unweighted path as a list of nodes from start to goal using BFS.",
+    "signature": "def bfs_shortest_path(graph, start, goal):",
+    "docstring": "Return the shortest unweighted path as a list of nodes from start to goal using BFS.",
+    "prompt": "# Task: Write a Python function `bfs_shortest_path`: Return the shortest unweighted path as a list of nodes from start to goal using BFS.\n# Solution:\ndef bfs_shortest_path(graph, start, goal):\n    \"\"\"Return the shortest unweighted path as a list of nodes from start to goal using BFS.\"\"\"\n",
+    "raw_prompt": "def bfs_shortest_path(graph, start, goal):\n    \"\"\"Return the shortest unweighted path as a list of nodes from start to goal using BFS.\"\"\"\n"
+  },
+  {
+    "id": "alg_018",
+    "category": "algorithms",
+    "function_name": "dfs_reachable",
+    "task": "Write a Python function `dfs_reachable`: Return the set of all nodes reachable from start in an adjacency-list graph.",
+    "signature": "def dfs_reachable(graph, start):",
+    "docstring": "Return the set of all nodes reachable from start in an adjacency-list graph.",
+    "prompt": "# Task: Write a Python function `dfs_reachable`: Return the set of all nodes reachable from start in an adjacency-list graph.\n# Solution:\ndef dfs_reachable(graph, start):\n    \"\"\"Return the set of all nodes reachable from start in an adjacency-list graph.\"\"\"\n",
+    "raw_prompt": "def dfs_reachable(graph, start):\n    \"\"\"Return the set of all nodes reachable from start in an adjacency-list graph.\"\"\"\n"
+  },
+  {
+    "id": "alg_019",
+    "category": "algorithms",
+    "function_name": "topological_sort",
+    "task": "Write a Python function `topological_sort`: Return a valid topological ordering of nodes in a directed acyclic graph.",
+    "signature": "def topological_sort(graph):",
+    "docstring": "Return a valid topological ordering of nodes in a directed acyclic graph.",
+    "prompt": "# Task: Write a Python function `topological_sort`: Return a valid topological ordering of nodes in a directed acyclic graph.\n# Solution:\ndef topological_sort(graph):\n    \"\"\"Return a valid topological ordering of nodes in a directed acyclic graph.\"\"\"\n",
+    "raw_prompt": "def topological_sort(graph):\n    \"\"\"Return a valid topological ordering of nodes in a directed acyclic graph.\"\"\"\n"
+  },
+  {
+    "id": "alg_020",
+    "category": "algorithms",
+    "function_name": "has_cycle_directed",
+    "task": "Write a Python function `has_cycle_directed`: Return True if the directed adjacency-list graph contains a cycle, else False.",
+    "signature": "def has_cycle_directed(graph):",
+    "docstring": "Return True if the directed adjacency-list graph contains a cycle, else False.",
+    "prompt": "# Task: Write a Python function `has_cycle_directed`: Return True if the directed adjacency-list graph contains a cycle, else False.\n# Solution:\ndef has_cycle_directed(graph):\n    \"\"\"Return True if the directed adjacency-list graph contains a cycle, else False.\"\"\"\n",
+    "raw_prompt": "def has_cycle_directed(graph):\n    \"\"\"Return True if the directed adjacency-list graph contains a cycle, else False.\"\"\"\n"
+  },
+  {
+    "id": "alg_021",
+    "category": "algorithms",
+    "function_name": "dijkstra_distances",
+    "task": "Write a Python function `dijkstra_distances`: Return a dict mapping each node to its shortest distance from start in a non-negative weighted graph.",
+    "signature": "def dijkstra_distances(graph, start):",
+    "docstring": "Return a dict mapping each node to its shortest distance from start in a non-negative weighted graph.",
+    "prompt": "# Task: Write a Python function `dijkstra_distances`: Return a dict mapping each node to its shortest distance from start in a non-negative weighted graph.\n# Solution:\ndef dijkstra_distances(graph, start):\n    \"\"\"Return a dict mapping each node to its shortest distance from start in a non-negative weighted graph.\"\"\"\n",
+    "raw_prompt": "def dijkstra_distances(graph, start):\n    \"\"\"Return a dict mapping each node to its shortest distance from start in a non-negative weighted graph.\"\"\"\n"
+  },
+  {
+    "id": "alg_022",
+    "category": "algorithms",
+    "function_name": "is_bipartite",
+    "task": "Write a Python function `is_bipartite`: Return True if an undirected adjacency-list graph is bipartite, else False.",
+    "signature": "def is_bipartite(graph):",
+    "docstring": "Return True if an undirected adjacency-list graph is bipartite, else False.",
+    "prompt": "# Task: Write a Python function `is_bipartite`: Return True if an undirected adjacency-list graph is bipartite, else False.\n# Solution:\ndef is_bipartite(graph):\n    \"\"\"Return True if an undirected adjacency-list graph is bipartite, else False.\"\"\"\n",
+    "raw_prompt": "def is_bipartite(graph):\n    \"\"\"Return True if an undirected adjacency-list graph is bipartite, else False.\"\"\"\n"
+  },
+  {
+    "id": "alg_023",
+    "category": "algorithms",
+    "function_name": "sliding_window_max",
+    "task": "Write a Python function `sliding_window_max`: Return the maximum value in each contiguous sliding window of size k.",
+    "signature": "def sliding_window_max(nums, k):",
+    "docstring": "Return the maximum value in each contiguous sliding window of size k.",
+    "prompt": "# Task: Write a Python function `sliding_window_max`: Return the maximum value in each contiguous sliding window of size k.\n# Solution:\ndef sliding_window_max(nums, k):\n    \"\"\"Return the maximum value in each contiguous sliding window of size k.\"\"\"\n",
+    "raw_prompt": "def sliding_window_max(nums, k):\n    \"\"\"Return the maximum value in each contiguous sliding window of size k.\"\"\"\n"
+  },
+  {
+    "id": "alg_024",
+    "category": "algorithms",
+    "function_name": "longest_unique_substring",
+    "task": "Write a Python function `longest_unique_substring`: Return the length of the longest substring of s without repeating characters.",
+    "signature": "def longest_unique_substring(s):",
+    "docstring": "Return the length of the longest substring of s without repeating characters.",
+    "prompt": "# Task: Write a Python function `longest_unique_substring`: Return the length of the longest substring of s without repeating characters.\n# Solution:\ndef longest_unique_substring(s):\n    \"\"\"Return the length of the longest substring of s without repeating characters.\"\"\"\n",
+    "raw_prompt": "def longest_unique_substring(s):\n    \"\"\"Return the length of the longest substring of s without repeating characters.\"\"\"\n"
+  },
+  {
+    "id": "alg_025",
+    "category": "algorithms",
+    "function_name": "activity_selection",
+    "task": "Write a Python function `activity_selection`: Return the maximum number of non-overlapping (start, end) activities.",
+    "signature": "def activity_selection(intervals):",
+    "docstring": "Return the maximum number of non-overlapping (start, end) activities.",
+    "prompt": "# Task: Write a Python function `activity_selection`: Return the maximum number of non-overlapping (start, end) activities.\n# Solution:\ndef activity_selection(intervals):\n    \"\"\"Return the maximum number of non-overlapping (start, end) activities.\"\"\"\n",
+    "raw_prompt": "def activity_selection(intervals):\n    \"\"\"Return the maximum number of non-overlapping (start, end) activities.\"\"\"\n"
+  },
+  {
+    "id": "alg_026",
+    "category": "algorithms",
+    "function_name": "find_peak_element",
+    "task": "Write a Python function `find_peak_element`: Return the index of any local peak element in nums.",
+    "signature": "def find_peak_element(nums):",
+    "docstring": "Return the index of any local peak element in nums.",
+    "prompt": "# Task: Write a Python function `find_peak_element`: Return the index of any local peak element in nums.\n# Solution:\ndef find_peak_element(nums):\n    \"\"\"Return the index of any local peak element in nums.\"\"\"\n",
+    "raw_prompt": "def find_peak_element(nums):\n    \"\"\"Return the index of any local peak element in nums.\"\"\"\n"
+  },
+  {
+    "id": "alg_027",
+    "category": "algorithms",
+    "function_name": "search_rotated_array",
+    "task": "Write a Python function `search_rotated_array`: Return index of target in a rotated sorted list of unique ints, or -1.",
+    "signature": "def search_rotated_array(nums, target):",
+    "docstring": "Return index of target in a rotated sorted list of unique ints, or -1.",
+    "prompt": "# Task: Write a Python function `search_rotated_array`: Return index of target in a rotated sorted list of unique ints, or -1.\n# Solution:\ndef search_rotated_array(nums, target):\n    \"\"\"Return index of target in a rotated sorted list of unique ints, or -1.\"\"\"\n",
+    "raw_prompt": "def search_rotated_array(nums, target):\n    \"\"\"Return index of target in a rotated sorted list of unique ints, or -1.\"\"\"\n"
+  },
+  {
+    "id": "alg_028",
+    "category": "algorithms",
+    "function_name": "container_most_water",
+    "task": "Write a Python function `container_most_water`: Return the maximum water area formed between any two vertical lines.",
+    "signature": "def container_most_water(heights):",
+    "docstring": "Return the maximum water area formed between any two vertical lines.",
+    "prompt": "# Task: Write a Python function `container_most_water`: Return the maximum water area formed between any two vertical lines.\n# Solution:\ndef container_most_water(heights):\n    \"\"\"Return the maximum water area formed between any two vertical lines.\"\"\"\n",
+    "raw_prompt": "def container_most_water(heights):\n    \"\"\"Return the maximum water area formed between any two vertical lines.\"\"\"\n"
+  },
+  {
+    "id": "alg_029",
+    "category": "algorithms",
+    "function_name": "majority_element",
+    "task": "Write a Python function `majority_element`: Return the element appearing more than n // 2 times in nums using Boyer-Moore.",
+    "signature": "def majority_element(nums):",
+    "docstring": "Return the element appearing more than n // 2 times in nums using Boyer-Moore.",
+    "prompt": "# Task: Write a Python function `majority_element`: Return the element appearing more than n // 2 times in nums using Boyer-Moore.\n# Solution:\ndef majority_element(nums):\n    \"\"\"Return the element appearing more than n // 2 times in nums using Boyer-Moore.\"\"\"\n",
+    "raw_prompt": "def majority_element(nums):\n    \"\"\"Return the element appearing more than n // 2 times in nums using Boyer-Moore.\"\"\"\n"
+  },
+  {
+    "id": "alg_030",
+    "category": "algorithms",
+    "function_name": "next_permutation",
+    "task": "Write a Python function `next_permutation`: Transform nums into its next lexicographical permutation in place and return it.",
+    "signature": "def next_permutation(nums):",
+    "docstring": "Transform nums into its next lexicographical permutation in place and return it.",
+    "prompt": "# Task: Write a Python function `next_permutation`: Transform nums into its next lexicographical permutation in place and return it.\n# Solution:\ndef next_permutation(nums):\n    \"\"\"Transform nums into its next lexicographical permutation in place and return it.\"\"\"\n",
+    "raw_prompt": "def next_permutation(nums):\n    \"\"\"Transform nums into its next lexicographical permutation in place and return it.\"\"\"\n"
+  },
+  {
+    "id": "ds_001",
+    "category": "data_structures",
+    "function_name": "is_balanced_brackets",
+    "task": "Write a Python function `is_balanced_brackets`: Return True if all (), [], and {} brackets in string s are properly balanced.",
+    "signature": "def is_balanced_brackets(s):",
+    "docstring": "Return True if all (), [], and {} brackets in string s are properly balanced.",
+    "prompt": "# Task: Write a Python function `is_balanced_brackets`: Return True if all (), [], and {} brackets in string s are properly balanced.\n# Solution:\ndef is_balanced_brackets(s):\n    \"\"\"Return True if all (), [], and {} brackets in string s are properly balanced.\"\"\"\n",
+    "raw_prompt": "def is_balanced_brackets(s):\n    \"\"\"Return True if all (), [], and {} brackets in string s are properly balanced.\"\"\"\n"
+  },
+  {
+    "id": "ds_002",
+    "category": "data_structures",
+    "function_name": "eval_rpn",
+    "task": "Write a Python function `eval_rpn`: Evaluate an arithmetic expression in Reverse Polish Notation using a stack.",
+    "signature": "def eval_rpn(tokens):",
+    "docstring": "Evaluate an arithmetic expression in Reverse Polish Notation using a stack.",
+    "prompt": "# Task: Write a Python function `eval_rpn`: Evaluate an arithmetic expression in Reverse Polish Notation using a stack.\n# Solution:\ndef eval_rpn(tokens):\n    \"\"\"Evaluate an arithmetic expression in Reverse Polish Notation using a stack.\"\"\"\n",
+    "raw_prompt": "def eval_rpn(tokens):\n    \"\"\"Evaluate an arithmetic expression in Reverse Polish Notation using a stack.\"\"\"\n"
+  },
+  {
+    "id": "ds_003",
+    "category": "data_structures",
+    "function_name": "min_stack_ops",
+    "task": "Write a Python function `min_stack_ops`: Process push/pop/min operations and return the list of queried minimum values.",
+    "signature": "def min_stack_ops(operations):",
+    "docstring": "Process push/pop/min operations and return the list of queried minimum values.",
+    "prompt": "# Task: Write a Python function `min_stack_ops`: Process push/pop/min operations and return the list of queried minimum values.\n# Solution:\ndef min_stack_ops(operations):\n    \"\"\"Process push/pop/min operations and return the list of queried minimum values.\"\"\"\n",
+    "raw_prompt": "def min_stack_ops(operations):\n    \"\"\"Process push/pop/min operations and return the list of queried minimum values.\"\"\"\n"
+  },
+  {
+    "id": "ds_004",
+    "category": "data_structures",
+    "function_name": "next_greater_elements",
+    "task": "Write a Python function `next_greater_elements`: Return a list where each element is the next greater element to its right, or -1.",
+    "signature": "def next_greater_elements(nums):",
+    "docstring": "Return a list where each element is the next greater element to its right, or -1.",
+    "prompt": "# Task: Write a Python function `next_greater_elements`: Return a list where each element is the next greater element to its right, or -1.\n# Solution:\ndef next_greater_elements(nums):\n    \"\"\"Return a list where each element is the next greater element to its right, or -1.\"\"\"\n",
+    "raw_prompt": "def next_greater_elements(nums):\n    \"\"\"Return a list where each element is the next greater element to its right, or -1.\"\"\"\n"
+  },
+  {
+    "id": "ds_005",
+    "category": "data_structures",
+    "function_name": "daily_temperatures",
+    "task": "Write a Python function `daily_temperatures`: Return days until a warmer temperature for each day using a monotonic stack.",
+    "signature": "def daily_temperatures(temps):",
+    "docstring": "Return days until a warmer temperature for each day using a monotonic stack.",
+    "prompt": "# Task: Write a Python function `daily_temperatures`: Return days until a warmer temperature for each day using a monotonic stack.\n# Solution:\ndef daily_temperatures(temps):\n    \"\"\"Return days until a warmer temperature for each day using a monotonic stack.\"\"\"\n",
+    "raw_prompt": "def daily_temperatures(temps):\n    \"\"\"Return days until a warmer temperature for each day using a monotonic stack.\"\"\"\n"
+  },
+  {
+    "id": "ds_006",
+    "category": "data_structures",
+    "function_name": "queue_from_stacks",
+    "task": "Write a Python function `queue_from_stacks`: Simulate a FIFO queue using two stacks and return results of dequeue operations.",
+    "signature": "def queue_from_stacks(operations):",
+    "docstring": "Simulate a FIFO queue using two stacks and return results of dequeue operations.",
+    "prompt": "# Task: Write a Python function `queue_from_stacks`: Simulate a FIFO queue using two stacks and return results of dequeue operations.\n# Solution:\ndef queue_from_stacks(operations):\n    \"\"\"Simulate a FIFO queue using two stacks and return results of dequeue operations.\"\"\"\n",
+    "raw_prompt": "def queue_from_stacks(operations):\n    \"\"\"Simulate a FIFO queue using two stacks and return results of dequeue operations.\"\"\"\n"
+  },
+  {
+    "id": "ds_007",
+    "category": "data_structures",
+    "function_name": "k_largest_elements",
+    "task": "Write a Python function `k_largest_elements`: Return the k largest elements in nums in descending order using a heap.",
+    "signature": "def k_largest_elements(nums, k):",
+    "docstring": "Return the k largest elements in nums in descending order using a heap.",
+    "prompt": "# Task: Write a Python function `k_largest_elements`: Return the k largest elements in nums in descending order using a heap.\n# Solution:\ndef k_largest_elements(nums, k):\n    \"\"\"Return the k largest elements in nums in descending order using a heap.\"\"\"\n",
+    "raw_prompt": "def k_largest_elements(nums, k):\n    \"\"\"Return the k largest elements in nums in descending order using a heap.\"\"\"\n"
+  },
+  {
+    "id": "ds_008",
+    "category": "data_structures",
+    "function_name": "merge_k_sorted_lists",
+    "task": "Write a Python function `merge_k_sorted_lists`: Merge k sorted lists into a single sorted list using a min-heap.",
+    "signature": "def merge_k_sorted_lists(lists):",
+    "docstring": "Merge k sorted lists into a single sorted list using a min-heap.",
+    "prompt": "# Task: Write a Python function `merge_k_sorted_lists`: Merge k sorted lists into a single sorted list using a min-heap.\n# Solution:\ndef merge_k_sorted_lists(lists):\n    \"\"\"Merge k sorted lists into a single sorted list using a min-heap.\"\"\"\n",
+    "raw_prompt": "def merge_k_sorted_lists(lists):\n    \"\"\"Merge k sorted lists into a single sorted list using a min-heap.\"\"\"\n"
+  },
+  {
+    "id": "ds_009",
+    "category": "data_structures",
+    "function_name": "invert_dict",
+    "task": "Write a Python function `invert_dict`: Invert a dictionary so values map to lists of their original keys.",
+    "signature": "def invert_dict(mapping):",
+    "docstring": "Invert a dictionary so values map to lists of their original keys.",
+    "prompt": "# Task: Write a Python function `invert_dict`: Invert a dictionary so values map to lists of their original keys.\n# Solution:\ndef invert_dict(mapping):\n    \"\"\"Invert a dictionary so values map to lists of their original keys.\"\"\"\n",
+    "raw_prompt": "def invert_dict(mapping):\n    \"\"\"Invert a dictionary so values map to lists of their original keys.\"\"\"\n"
+  },
+  {
+    "id": "ds_010",
+    "category": "data_structures",
+    "function_name": "deep_merge_dicts",
+    "task": "Write a Python function `deep_merge_dicts`: Return a new dictionary recursively merging nested dicts d1 and d2.",
+    "signature": "def deep_merge_dicts(d1, d2):",
+    "docstring": "Return a new dictionary recursively merging nested dicts d1 and d2.",
+    "prompt": "# Task: Write a Python function `deep_merge_dicts`: Return a new dictionary recursively merging nested dicts d1 and d2.\n# Solution:\ndef deep_merge_dicts(d1, d2):\n    \"\"\"Return a new dictionary recursively merging nested dicts d1 and d2.\"\"\"\n",
+    "raw_prompt": "def deep_merge_dicts(d1, d2):\n    \"\"\"Return a new dictionary recursively merging nested dicts d1 and d2.\"\"\"\n"
+  },
+  {
+    "id": "ds_011",
+    "category": "data_structures",
+    "function_name": "group_by_key",
+    "task": "Write a Python function `group_by_key`: Group a list of dictionaries by the value of the specified key.",
+    "signature": "def group_by_key(records, key):",
+    "docstring": "Group a list of dictionaries by the value of the specified key.",
+    "prompt": "# Task: Write a Python function `group_by_key`: Group a list of dictionaries by the value of the specified key.\n# Solution:\ndef group_by_key(records, key):\n    \"\"\"Group a list of dictionaries by the value of the specified key.\"\"\"\n",
+    "raw_prompt": "def group_by_key(records, key):\n    \"\"\"Group a list of dictionaries by the value of the specified key.\"\"\"\n"
+  },
+  {
+    "id": "ds_012",
+    "category": "data_structures",
+    "function_name": "frequency_map",
+    "task": "Write a Python function `frequency_map`: Return a dictionary mapping each item in items to its occurrence count.",
+    "signature": "def frequency_map(items):",
+    "docstring": "Return a dictionary mapping each item in items to its occurrence count.",
+    "prompt": "# Task: Write a Python function `frequency_map`: Return a dictionary mapping each item in items to its occurrence count.\n# Solution:\ndef frequency_map(items):\n    \"\"\"Return a dictionary mapping each item in items to its occurrence count.\"\"\"\n",
+    "raw_prompt": "def frequency_map(items):\n    \"\"\"Return a dictionary mapping each item in items to its occurrence count.\"\"\"\n"
+  },
+  {
+    "id": "ds_013",
+    "category": "data_structures",
+    "function_name": "top_k_frequent",
+    "task": "Write a Python function `top_k_frequent`: Return the k most frequent elements from items.",
+    "signature": "def top_k_frequent(items, k):",
+    "docstring": "Return the k most frequent elements from items.",
+    "prompt": "# Task: Write a Python function `top_k_frequent`: Return the k most frequent elements from items.\n# Solution:\ndef top_k_frequent(items, k):\n    \"\"\"Return the k most frequent elements from items.\"\"\"\n",
+    "raw_prompt": "def top_k_frequent(items, k):\n    \"\"\"Return the k most frequent elements from items.\"\"\"\n"
+  },
+  {
+    "id": "ds_014",
+    "category": "data_structures",
+    "function_name": "lru_cache_simulate",
+    "task": "Write a Python function `lru_cache_simulate`: Simulate an LRU cache of given capacity on get/put ops and return get results.",
+    "signature": "def lru_cache_simulate(capacity, ops):",
+    "docstring": "Simulate an LRU cache of given capacity on get/put ops and return get results.",
+    "prompt": "# Task: Write a Python function `lru_cache_simulate`: Simulate an LRU cache of given capacity on get/put ops and return get results.\n# Solution:\ndef lru_cache_simulate(capacity, ops):\n    \"\"\"Simulate an LRU cache of given capacity on get/put ops and return get results.\"\"\"\n",
+    "raw_prompt": "def lru_cache_simulate(capacity, ops):\n    \"\"\"Simulate an LRU cache of given capacity on get/put ops and return get results.\"\"\"\n"
+  },
+  {
+    "id": "ds_015",
+    "category": "data_structures",
+    "function_name": "trie_insert_search",
+    "task": "Write a Python function `trie_insert_search`: Build a prefix trie from words and return booleans for whether each query exists.",
+    "signature": "def trie_insert_search(words, queries):",
+    "docstring": "Build a prefix trie from words and return booleans for whether each query exists.",
+    "prompt": "# Task: Write a Python function `trie_insert_search`: Build a prefix trie from words and return booleans for whether each query exists.\n# Solution:\ndef trie_insert_search(words, queries):\n    \"\"\"Build a prefix trie from words and return booleans for whether each query exists.\"\"\"\n",
+    "raw_prompt": "def trie_insert_search(words, queries):\n    \"\"\"Build a prefix trie from words and return booleans for whether each query exists.\"\"\"\n"
+  },
+  {
+    "id": "ds_016",
+    "category": "data_structures",
+    "function_name": "trie_prefix_count",
+    "task": "Write a Python function `trie_prefix_count`: Count how many words in words start with prefix using a trie or prefix structure.",
+    "signature": "def trie_prefix_count(words, prefix):",
+    "docstring": "Count how many words in words start with prefix using a trie or prefix structure.",
+    "prompt": "# Task: Write a Python function `trie_prefix_count`: Count how many words in words start with prefix using a trie or prefix structure.\n# Solution:\ndef trie_prefix_count(words, prefix):\n    \"\"\"Count how many words in words start with prefix using a trie or prefix structure.\"\"\"\n",
+    "raw_prompt": "def trie_prefix_count(words, prefix):\n    \"\"\"Count how many words in words start with prefix using a trie or prefix structure.\"\"\"\n"
+  },
+  {
+    "id": "ds_017",
+    "category": "data_structures",
+    "function_name": "union_find_components",
+    "task": "Write a Python function `union_find_components`: Return the number of connected components among n nodes given undirected edges.",
+    "signature": "def union_find_components(n, edges):",
+    "docstring": "Return the number of connected components among n nodes given undirected edges.",
+    "prompt": "# Task: Write a Python function `union_find_components`: Return the number of connected components among n nodes given undirected edges.\n# Solution:\ndef union_find_components(n, edges):\n    \"\"\"Return the number of connected components among n nodes given undirected edges.\"\"\"\n",
+    "raw_prompt": "def union_find_components(n, edges):\n    \"\"\"Return the number of connected components among n nodes given undirected edges.\"\"\"\n"
+  },
+  {
+    "id": "ds_018",
+    "category": "data_structures",
+    "function_name": "transpose_matrix",
+    "task": "Write a Python function `transpose_matrix`: Return the transpose of a 2D list matrix.",
+    "signature": "def transpose_matrix(matrix):",
+    "docstring": "Return the transpose of a 2D list matrix.",
+    "prompt": "# Task: Write a Python function `transpose_matrix`: Return the transpose of a 2D list matrix.\n# Solution:\ndef transpose_matrix(matrix):\n    \"\"\"Return the transpose of a 2D list matrix.\"\"\"\n",
+    "raw_prompt": "def transpose_matrix(matrix):\n    \"\"\"Return the transpose of a 2D list matrix.\"\"\"\n"
+  },
+  {
+    "id": "ds_019",
+    "category": "data_structures",
+    "function_name": "rotate_matrix_90",
+    "task": "Write a Python function `rotate_matrix_90`: Return an n x n matrix rotated 90 degrees clockwise.",
+    "signature": "def rotate_matrix_90(matrix):",
+    "docstring": "Return an n x n matrix rotated 90 degrees clockwise.",
+    "prompt": "# Task: Write a Python function `rotate_matrix_90`: Return an n x n matrix rotated 90 degrees clockwise.\n# Solution:\ndef rotate_matrix_90(matrix):\n    \"\"\"Return an n x n matrix rotated 90 degrees clockwise.\"\"\"\n",
+    "raw_prompt": "def rotate_matrix_90(matrix):\n    \"\"\"Return an n x n matrix rotated 90 degrees clockwise.\"\"\"\n"
+  },
+  {
+    "id": "ds_020",
+    "category": "data_structures",
+    "function_name": "spiral_order_matrix",
+    "task": "Write a Python function `spiral_order_matrix`: Return all elements of a 2D matrix in clockwise spiral order.",
+    "signature": "def spiral_order_matrix(matrix):",
+    "docstring": "Return all elements of a 2D matrix in clockwise spiral order.",
+    "prompt": "# Task: Write a Python function `spiral_order_matrix`: Return all elements of a 2D matrix in clockwise spiral order.\n# Solution:\ndef spiral_order_matrix(matrix):\n    \"\"\"Return all elements of a 2D matrix in clockwise spiral order.\"\"\"\n",
+    "raw_prompt": "def spiral_order_matrix(matrix):\n    \"\"\"Return all elements of a 2D matrix in clockwise spiral order.\"\"\"\n"
+  },
+  {
+    "id": "ds_021",
+    "category": "data_structures",
+    "function_name": "matrix_multiply",
+    "task": "Write a Python function `matrix_multiply`: Return the matrix product of 2D matrices a and b.",
+    "signature": "def matrix_multiply(a, b):",
+    "docstring": "Return the matrix product of 2D matrices a and b.",
+    "prompt": "# Task: Write a Python function `matrix_multiply`: Return the matrix product of 2D matrices a and b.\n# Solution:\ndef matrix_multiply(a, b):\n    \"\"\"Return the matrix product of 2D matrices a and b.\"\"\"\n",
+    "raw_prompt": "def matrix_multiply(a, b):\n    \"\"\"Return the matrix product of 2D matrices a and b.\"\"\"\n"
+  },
+  {
+    "id": "ds_022",
+    "category": "data_structures",
+    "function_name": "sparse_dot_product",
+    "task": "Write a Python function `sparse_dot_product`: Compute the dot product of two sparse vectors represented as index-to-value dicts.",
+    "signature": "def sparse_dot_product(vec1, vec2):",
+    "docstring": "Compute the dot product of two sparse vectors represented as index-to-value dicts.",
+    "prompt": "# Task: Write a Python function `sparse_dot_product`: Compute the dot product of two sparse vectors represented as index-to-value dicts.\n# Solution:\ndef sparse_dot_product(vec1, vec2):\n    \"\"\"Compute the dot product of two sparse vectors represented as index-to-value dicts.\"\"\"\n",
+    "raw_prompt": "def sparse_dot_product(vec1, vec2):\n    \"\"\"Compute the dot product of two sparse vectors represented as index-to-value dicts.\"\"\"\n"
+  },
+  {
+    "id": "ds_023",
+    "category": "data_structures",
+    "function_name": "linked_list_to_list",
+    "task": "Write a Python function `linked_list_to_list`: Convert a singly linked list with .val and .next attributes into a Python list.",
+    "signature": "def linked_list_to_list(head):",
+    "docstring": "Convert a singly linked list with .val and .next attributes into a Python list.",
+    "prompt": "# Task: Write a Python function `linked_list_to_list`: Convert a singly linked list with .val and .next attributes into a Python list.\n# Solution:\ndef linked_list_to_list(head):\n    \"\"\"Convert a singly linked list with .val and .next attributes into a Python list.\"\"\"\n",
+    "raw_prompt": "def linked_list_to_list(head):\n    \"\"\"Convert a singly linked list with .val and .next attributes into a Python list.\"\"\"\n"
+  },
+  {
+    "id": "ds_024",
+    "category": "data_structures",
+    "function_name": "reverse_linked_list",
+    "task": "Write a Python function `reverse_linked_list`: Reverse a singly linked list in place and return the new head node.",
+    "signature": "def reverse_linked_list(head):",
+    "docstring": "Reverse a singly linked list in place and return the new head node.",
+    "prompt": "# Task: Write a Python function `reverse_linked_list`: Reverse a singly linked list in place and return the new head node.\n# Solution:\ndef reverse_linked_list(head):\n    \"\"\"Reverse a singly linked list in place and return the new head node.\"\"\"\n",
+    "raw_prompt": "def reverse_linked_list(head):\n    \"\"\"Reverse a singly linked list in place and return the new head node.\"\"\"\n"
+  },
+  {
+    "id": "ds_025",
+    "category": "data_structures",
+    "function_name": "detect_list_cycle",
+    "task": "Write a Python function `detect_list_cycle`: Return True if a singly linked list contains a cycle using Floyd's algorithm.",
+    "signature": "def detect_list_cycle(head):",
+    "docstring": "Return True if a singly linked list contains a cycle using Floyd's algorithm.",
+    "prompt": "# Task: Write a Python function `detect_list_cycle`: Return True if a singly linked list contains a cycle using Floyd's algorithm.\n# Solution:\ndef detect_list_cycle(head):\n    \"\"\"Return True if a singly linked list contains a cycle using Floyd's algorithm.\"\"\"\n",
+    "raw_prompt": "def detect_list_cycle(head):\n    \"\"\"Return True if a singly linked list contains a cycle using Floyd's algorithm.\"\"\"\n"
+  },
+  {
+    "id": "ds_026",
+    "category": "data_structures",
+    "function_name": "bst_insert",
+    "task": "Write a Python function `bst_insert`: Insert val into a binary search tree with .val, .left, .right and return root.",
+    "signature": "def bst_insert(root, val):",
+    "docstring": "Insert val into a binary search tree with .val, .left, .right and return root.",
+    "prompt": "# Task: Write a Python function `bst_insert`: Insert val into a binary search tree with .val, .left, .right and return root.\n# Solution:\ndef bst_insert(root, val):\n    \"\"\"Insert val into a binary search tree with .val, .left, .right and return root.\"\"\"\n",
+    "raw_prompt": "def bst_insert(root, val):\n    \"\"\"Insert val into a binary search tree with .val, .left, .right and return root.\"\"\"\n"
+  },
+  {
+    "id": "ds_027",
+    "category": "data_structures",
+    "function_name": "bst_search",
+    "task": "Write a Python function `bst_search`: Return True if target exists in a binary search tree rooted at root.",
+    "signature": "def bst_search(root, target):",
+    "docstring": "Return True if target exists in a binary search tree rooted at root.",
+    "prompt": "# Task: Write a Python function `bst_search`: Return True if target exists in a binary search tree rooted at root.\n# Solution:\ndef bst_search(root, target):\n    \"\"\"Return True if target exists in a binary search tree rooted at root.\"\"\"\n",
+    "raw_prompt": "def bst_search(root, target):\n    \"\"\"Return True if target exists in a binary search tree rooted at root.\"\"\"\n"
+  },
+  {
+    "id": "ds_028",
+    "category": "data_structures",
+    "function_name": "level_order_traversal",
+    "task": "Write a Python function `level_order_traversal`: Return values of a binary tree grouped by depth level from top to bottom.",
+    "signature": "def level_order_traversal(root):",
+    "docstring": "Return values of a binary tree grouped by depth level from top to bottom.",
+    "prompt": "# Task: Write a Python function `level_order_traversal`: Return values of a binary tree grouped by depth level from top to bottom.\n# Solution:\ndef level_order_traversal(root):\n    \"\"\"Return values of a binary tree grouped by depth level from top to bottom.\"\"\"\n",
+    "raw_prompt": "def level_order_traversal(root):\n    \"\"\"Return values of a binary tree grouped by depth level from top to bottom.\"\"\"\n"
+  },
+  {
+    "id": "ds_029",
+    "category": "data_structures",
+    "function_name": "symmetric_difference_sets",
+    "task": "Write a Python function `symmetric_difference_sets`: Return a sorted list of elements present in exactly one of sequences a or b.",
+    "signature": "def symmetric_difference_sets(a, b):",
+    "docstring": "Return a sorted list of elements present in exactly one of sequences a or b.",
+    "prompt": "# Task: Write a Python function `symmetric_difference_sets`: Return a sorted list of elements present in exactly one of sequences a or b.\n# Solution:\ndef symmetric_difference_sets(a, b):\n    \"\"\"Return a sorted list of elements present in exactly one of sequences a or b.\"\"\"\n",
+    "raw_prompt": "def symmetric_difference_sets(a, b):\n    \"\"\"Return a sorted list of elements present in exactly one of sequences a or b.\"\"\"\n"
+  },
+  {
+    "id": "ds_030",
+    "category": "data_structures",
+    "function_name": "index_by_id",
+    "task": "Write a Python function `index_by_id`: Build a dict mapping each record's id_field value to the record itself.",
+    "signature": "def index_by_id(items, id_field='id'):",
+    "docstring": "Build a dict mapping each record's id_field value to the record itself.",
+    "prompt": "# Task: Write a Python function `index_by_id`: Build a dict mapping each record's id_field value to the record itself.\n# Solution:\ndef index_by_id(items, id_field='id'):\n    \"\"\"Build a dict mapping each record's id_field value to the record itself.\"\"\"\n",
+    "raw_prompt": "def index_by_id(items, id_field='id'):\n    \"\"\"Build a dict mapping each record's id_field value to the record itself.\"\"\"\n"
+  },
+  {
+    "id": "str_001",
+    "category": "string_list_manipulation",
+    "function_name": "is_palindrome",
+    "task": "Write a Python function `is_palindrome`: Return True if string s is a palindrome ignoring case and non-alphanumeric chars.",
+    "signature": "def is_palindrome(s):",
+    "docstring": "Return True if string s is a palindrome ignoring case and non-alphanumeric chars.",
+    "prompt": "# Task: Write a Python function `is_palindrome`: Return True if string s is a palindrome ignoring case and non-alphanumeric chars.\n# Solution:\ndef is_palindrome(s):\n    \"\"\"Return True if string s is a palindrome ignoring case and non-alphanumeric chars.\"\"\"\n",
+    "raw_prompt": "def is_palindrome(s):\n    \"\"\"Return True if string s is a palindrome ignoring case and non-alphanumeric chars.\"\"\"\n"
+  },
+  {
+    "id": "str_002",
+    "category": "string_list_manipulation",
+    "function_name": "are_anagrams",
+    "task": "Write a Python function `are_anagrams`: Return True if strings s1 and s2 are anagrams of each other.",
+    "signature": "def are_anagrams(s1, s2):",
+    "docstring": "Return True if strings s1 and s2 are anagrams of each other.",
+    "prompt": "# Task: Write a Python function `are_anagrams`: Return True if strings s1 and s2 are anagrams of each other.\n# Solution:\ndef are_anagrams(s1, s2):\n    \"\"\"Return True if strings s1 and s2 are anagrams of each other.\"\"\"\n",
+    "raw_prompt": "def are_anagrams(s1, s2):\n    \"\"\"Return True if strings s1 and s2 are anagrams of each other.\"\"\"\n"
+  },
+  {
+    "id": "str_003",
+    "category": "string_list_manipulation",
+    "function_name": "reverse_words",
+    "task": "Write a Python function `reverse_words`: Reverse the order of whitespace-separated words in sentence.",
+    "signature": "def reverse_words(sentence):",
+    "docstring": "Reverse the order of whitespace-separated words in sentence.",
+    "prompt": "# Task: Write a Python function `reverse_words`: Reverse the order of whitespace-separated words in sentence.\n# Solution:\ndef reverse_words(sentence):\n    \"\"\"Reverse the order of whitespace-separated words in sentence.\"\"\"\n",
+    "raw_prompt": "def reverse_words(sentence):\n    \"\"\"Reverse the order of whitespace-separated words in sentence.\"\"\"\n"
+  },
+  {
+    "id": "str_004",
+    "category": "string_list_manipulation",
+    "function_name": "run_length_encode",
+    "task": "Write a Python function `run_length_encode`: Compress string s using run-length encoding as a list of (char, count) tuples.",
+    "signature": "def run_length_encode(s):",
+    "docstring": "Compress string s using run-length encoding as a list of (char, count) tuples.",
+    "prompt": "# Task: Write a Python function `run_length_encode`: Compress string s using run-length encoding as a list of (char, count) tuples.\n# Solution:\ndef run_length_encode(s):\n    \"\"\"Compress string s using run-length encoding as a list of (char, count) tuples.\"\"\"\n",
+    "raw_prompt": "def run_length_encode(s):\n    \"\"\"Compress string s using run-length encoding as a list of (char, count) tuples.\"\"\"\n"
+  },
+  {
+    "id": "str_005",
+    "category": "string_list_manipulation",
+    "function_name": "run_length_decode",
+    "task": "Write a Python function `run_length_decode`: Decode a list of (char, count) run-length pairs back into the original string.",
+    "signature": "def run_length_decode(pairs):",
+    "docstring": "Decode a list of (char, count) run-length pairs back into the original string.",
+    "prompt": "# Task: Write a Python function `run_length_decode`: Decode a list of (char, count) run-length pairs back into the original string.\n# Solution:\ndef run_length_decode(pairs):\n    \"\"\"Decode a list of (char, count) run-length pairs back into the original string.\"\"\"\n",
+    "raw_prompt": "def run_length_decode(pairs):\n    \"\"\"Decode a list of (char, count) run-length pairs back into the original string.\"\"\"\n"
+  },
+  {
+    "id": "str_006",
+    "category": "string_list_manipulation",
+    "function_name": "longest_common_prefix",
+    "task": "Write a Python function `longest_common_prefix`: Return the longest common prefix shared by all strings in the list.",
+    "signature": "def longest_common_prefix(strings):",
+    "docstring": "Return the longest common prefix shared by all strings in the list.",
+    "prompt": "# Task: Write a Python function `longest_common_prefix`: Return the longest common prefix shared by all strings in the list.\n# Solution:\ndef longest_common_prefix(strings):\n    \"\"\"Return the longest common prefix shared by all strings in the list.\"\"\"\n",
+    "raw_prompt": "def longest_common_prefix(strings):\n    \"\"\"Return the longest common prefix shared by all strings in the list.\"\"\"\n"
+  },
+  {
+    "id": "str_007",
+    "category": "string_list_manipulation",
+    "function_name": "camel_to_snake",
+    "task": "Write a Python function `camel_to_snake`: Convert a CamelCase identifier string into snake_case.",
+    "signature": "def camel_to_snake(name):",
+    "docstring": "Convert a CamelCase identifier string into snake_case.",
+    "prompt": "# Task: Write a Python function `camel_to_snake`: Convert a CamelCase identifier string into snake_case.\n# Solution:\ndef camel_to_snake(name):\n    \"\"\"Convert a CamelCase identifier string into snake_case.\"\"\"\n",
+    "raw_prompt": "def camel_to_snake(name):\n    \"\"\"Convert a CamelCase identifier string into snake_case.\"\"\"\n"
+  },
+  {
+    "id": "str_008",
+    "category": "string_list_manipulation",
+    "function_name": "snake_to_camel",
+    "task": "Write a Python function `snake_to_camel`: Convert a snake_case identifier string into lowerCamelCase.",
+    "signature": "def snake_to_camel(name):",
+    "docstring": "Convert a snake_case identifier string into lowerCamelCase.",
+    "prompt": "# Task: Write a Python function `snake_to_camel`: Convert a snake_case identifier string into lowerCamelCase.\n# Solution:\ndef snake_to_camel(name):\n    \"\"\"Convert a snake_case identifier string into lowerCamelCase.\"\"\"\n",
+    "raw_prompt": "def snake_to_camel(name):\n    \"\"\"Convert a snake_case identifier string into lowerCamelCase.\"\"\"\n"
+  },
+  {
+    "id": "str_009",
+    "category": "string_list_manipulation",
+    "function_name": "count_vowels_consonants",
+    "task": "Write a Python function `count_vowels_consonants`: Return a tuple (vowels, consonants) counting ASCII letters in string s.",
+    "signature": "def count_vowels_consonants(s):",
+    "docstring": "Return a tuple (vowels, consonants) counting ASCII letters in string s.",
+    "prompt": "# Task: Write a Python function `count_vowels_consonants`: Return a tuple (vowels, consonants) counting ASCII letters in string s.\n# Solution:\ndef count_vowels_consonants(s):\n    \"\"\"Return a tuple (vowels, consonants) counting ASCII letters in string s.\"\"\"\n",
+    "raw_prompt": "def count_vowels_consonants(s):\n    \"\"\"Return a tuple (vowels, consonants) counting ASCII letters in string s.\"\"\"\n"
+  },
+  {
+    "id": "str_010",
+    "category": "string_list_manipulation",
+    "function_name": "remove_consecutive_duplicates",
+    "task": "Write a Python function `remove_consecutive_duplicates`: Remove adjacent duplicate characters from string s and return the result.",
+    "signature": "def remove_consecutive_duplicates(s):",
+    "docstring": "Remove adjacent duplicate characters from string s and return the result.",
+    "prompt": "# Task: Write a Python function `remove_consecutive_duplicates`: Remove adjacent duplicate characters from string s and return the result.\n# Solution:\ndef remove_consecutive_duplicates(s):\n    \"\"\"Remove adjacent duplicate characters from string s and return the result.\"\"\"\n",
+    "raw_prompt": "def remove_consecutive_duplicates(s):\n    \"\"\"Remove adjacent duplicate characters from string s and return the result.\"\"\"\n"
+  },
+  {
+    "id": "str_011",
+    "category": "string_list_manipulation",
+    "function_name": "deduplicate_preserve_order",
+    "task": "Write a Python function `deduplicate_preserve_order`: Return a new list with duplicate items removed while preserving first-seen order.",
+    "signature": "def deduplicate_preserve_order(items):",
+    "docstring": "Return a new list with duplicate items removed while preserving first-seen order.",
+    "prompt": "# Task: Write a Python function `deduplicate_preserve_order`: Return a new list with duplicate items removed while preserving first-seen order.\n# Solution:\ndef deduplicate_preserve_order(items):\n    \"\"\"Return a new list with duplicate items removed while preserving first-seen order.\"\"\"\n",
+    "raw_prompt": "def deduplicate_preserve_order(items):\n    \"\"\"Return a new list with duplicate items removed while preserving first-seen order.\"\"\"\n"
+  },
+  {
+    "id": "str_012",
+    "category": "string_list_manipulation",
+    "function_name": "chunk_list",
+    "task": "Write a Python function `chunk_list`: Split list items into consecutive sublists of at most size elements.",
+    "signature": "def chunk_list(items, size):",
+    "docstring": "Split list items into consecutive sublists of at most size elements.",
+    "prompt": "# Task: Write a Python function `chunk_list`: Split list items into consecutive sublists of at most size elements.\n# Solution:\ndef chunk_list(items, size):\n    \"\"\"Split list items into consecutive sublists of at most size elements.\"\"\"\n",
+    "raw_prompt": "def chunk_list(items, size):\n    \"\"\"Split list items into consecutive sublists of at most size elements.\"\"\"\n"
+  },
+  {
+    "id": "str_013",
+    "category": "string_list_manipulation",
+    "function_name": "rotate_list",
+    "task": "Write a Python function `rotate_list`: Rotate list items to the right by k positions and return the new list.",
+    "signature": "def rotate_list(items, k):",
+    "docstring": "Rotate list items to the right by k positions and return the new list.",
+    "prompt": "# Task: Write a Python function `rotate_list`: Rotate list items to the right by k positions and return the new list.\n# Solution:\ndef rotate_list(items, k):\n    \"\"\"Rotate list items to the right by k positions and return the new list.\"\"\"\n",
+    "raw_prompt": "def rotate_list(items, k):\n    \"\"\"Rotate list items to the right by k positions and return the new list.\"\"\"\n"
+  },
+  {
+    "id": "str_014",
+    "category": "string_list_manipulation",
+    "function_name": "zip_longest_fill",
+    "task": "Write a Python function `zip_longest_fill`: Pair elements from lists a and b up to the longer length using fillvalue.",
+    "signature": "def zip_longest_fill(a, b, fillvalue=None):",
+    "docstring": "Pair elements from lists a and b up to the longer length using fillvalue.",
+    "prompt": "# Task: Write a Python function `zip_longest_fill`: Pair elements from lists a and b up to the longer length using fillvalue.\n# Solution:\ndef zip_longest_fill(a, b, fillvalue=None):\n    \"\"\"Pair elements from lists a and b up to the longer length using fillvalue.\"\"\"\n",
+    "raw_prompt": "def zip_longest_fill(a, b, fillvalue=None):\n    \"\"\"Pair elements from lists a and b up to the longer length using fillvalue.\"\"\"\n"
+  },
+  {
+    "id": "str_015",
+    "category": "string_list_manipulation",
+    "function_name": "partition_list",
+    "task": "Write a Python function `partition_list`: Split items into two lists: (matching, non_matching) according to predicate.",
+    "signature": "def partition_list(items, predicate):",
+    "docstring": "Split items into two lists: (matching, non_matching) according to predicate.",
+    "prompt": "# Task: Write a Python function `partition_list`: Split items into two lists: (matching, non_matching) according to predicate.\n# Solution:\ndef partition_list(items, predicate):\n    \"\"\"Split items into two lists: (matching, non_matching) according to predicate.\"\"\"\n",
+    "raw_prompt": "def partition_list(items, predicate):\n    \"\"\"Split items into two lists: (matching, non_matching) according to predicate.\"\"\"\n"
+  },
+  {
+    "id": "str_016",
+    "category": "string_list_manipulation",
+    "function_name": "interleave_lists",
+    "task": "Write a Python function `interleave_lists`: Return a list alternating elements from a and b until both are exhausted.",
+    "signature": "def interleave_lists(a, b):",
+    "docstring": "Return a list alternating elements from a and b until both are exhausted.",
+    "prompt": "# Task: Write a Python function `interleave_lists`: Return a list alternating elements from a and b until both are exhausted.\n# Solution:\ndef interleave_lists(a, b):\n    \"\"\"Return a list alternating elements from a and b until both are exhausted.\"\"\"\n",
+    "raw_prompt": "def interleave_lists(a, b):\n    \"\"\"Return a list alternating elements from a and b until both are exhausted.\"\"\"\n"
+  },
+  {
+    "id": "str_017",
+    "category": "string_list_manipulation",
+    "function_name": "find_all_occurrences",
+    "task": "Write a Python function `find_all_occurrences`: Return all starting indices where pattern occurs in text (including overlaps).",
+    "signature": "def find_all_occurrences(text, pattern):",
+    "docstring": "Return all starting indices where pattern occurs in text (including overlaps).",
+    "prompt": "# Task: Write a Python function `find_all_occurrences`: Return all starting indices where pattern occurs in text (including overlaps).\n# Solution:\ndef find_all_occurrences(text, pattern):\n    \"\"\"Return all starting indices where pattern occurs in text (including overlaps).\"\"\"\n",
+    "raw_prompt": "def find_all_occurrences(text, pattern):\n    \"\"\"Return all starting indices where pattern occurs in text (including overlaps).\"\"\"\n"
+  },
+  {
+    "id": "str_018",
+    "category": "string_list_manipulation",
+    "function_name": "caesar_cipher",
+    "task": "Write a Python function `caesar_cipher`: Encrypt ASCII letters in text by shifting them forward by shift positions.",
+    "signature": "def caesar_cipher(text, shift):",
+    "docstring": "Encrypt ASCII letters in text by shifting them forward by shift positions.",
+    "prompt": "# Task: Write a Python function `caesar_cipher`: Encrypt ASCII letters in text by shifting them forward by shift positions.\n# Solution:\ndef caesar_cipher(text, shift):\n    \"\"\"Encrypt ASCII letters in text by shifting them forward by shift positions.\"\"\"\n",
+    "raw_prompt": "def caesar_cipher(text, shift):\n    \"\"\"Encrypt ASCII letters in text by shifting them forward by shift positions.\"\"\"\n"
+  },
+  {
+    "id": "str_019",
+    "category": "string_list_manipulation",
+    "function_name": "title_case_words",
+    "task": "Write a Python function `title_case_words`: Capitalize the first letter of each word in sentence while lowercasing the rest.",
+    "signature": "def title_case_words(sentence):",
+    "docstring": "Capitalize the first letter of each word in sentence while lowercasing the rest.",
+    "prompt": "# Task: Write a Python function `title_case_words`: Capitalize the first letter of each word in sentence while lowercasing the rest.\n# Solution:\ndef title_case_words(sentence):\n    \"\"\"Capitalize the first letter of each word in sentence while lowercasing the rest.\"\"\"\n",
+    "raw_prompt": "def title_case_words(sentence):\n    \"\"\"Capitalize the first letter of each word in sentence while lowercasing the rest.\"\"\"\n"
+  },
+  {
+    "id": "str_020",
+    "category": "string_list_manipulation",
+    "function_name": "strip_extra_whitespace",
+    "task": "Write a Python function `strip_extra_whitespace`: Collapse consecutive whitespace into single spaces and strip leading/trailing space.",
+    "signature": "def strip_extra_whitespace(text):",
+    "docstring": "Collapse consecutive whitespace into single spaces and strip leading/trailing space.",
+    "prompt": "# Task: Write a Python function `strip_extra_whitespace`: Collapse consecutive whitespace into single spaces and strip leading/trailing space.\n# Solution:\ndef strip_extra_whitespace(text):\n    \"\"\"Collapse consecutive whitespace into single spaces and strip leading/trailing space.\"\"\"\n",
+    "raw_prompt": "def strip_extra_whitespace(text):\n    \"\"\"Collapse consecutive whitespace into single spaces and strip leading/trailing space.\"\"\"\n"
+  },
+  {
+    "id": "str_021",
+    "category": "string_list_manipulation",
+    "function_name": "parse_csv_line",
+    "task": "Write a Python function `parse_csv_line`: Split a simple comma-separated line into trimmed field strings.",
+    "signature": "def parse_csv_line(line):",
+    "docstring": "Split a simple comma-separated line into trimmed field strings.",
+    "prompt": "# Task: Write a Python function `parse_csv_line`: Split a simple comma-separated line into trimmed field strings.\n# Solution:\ndef parse_csv_line(line):\n    \"\"\"Split a simple comma-separated line into trimmed field strings.\"\"\"\n",
+    "raw_prompt": "def parse_csv_line(line):\n    \"\"\"Split a simple comma-separated line into trimmed field strings.\"\"\"\n"
+  },
+  {
+    "id": "str_022",
+    "category": "string_list_manipulation",
+    "function_name": "word_frequencies",
+    "task": "Write a Python function `word_frequencies`: Return a lowercase word-to-count dictionary ignoring punctuation.",
+    "signature": "def word_frequencies(text):",
+    "docstring": "Return a lowercase word-to-count dictionary ignoring punctuation.",
+    "prompt": "# Task: Write a Python function `word_frequencies`: Return a lowercase word-to-count dictionary ignoring punctuation.\n# Solution:\ndef word_frequencies(text):\n    \"\"\"Return a lowercase word-to-count dictionary ignoring punctuation.\"\"\"\n",
+    "raw_prompt": "def word_frequencies(text):\n    \"\"\"Return a lowercase word-to-count dictionary ignoring punctuation.\"\"\"\n"
+  },
+  {
+    "id": "str_023",
+    "category": "string_list_manipulation",
+    "function_name": "group_anagrams",
+    "task": "Write a Python function `group_anagrams`: Group a list of strings into sublists of anagrams.",
+    "signature": "def group_anagrams(words):",
+    "docstring": "Group a list of strings into sublists of anagrams.",
+    "prompt": "# Task: Write a Python function `group_anagrams`: Group a list of strings into sublists of anagrams.\n# Solution:\ndef group_anagrams(words):\n    \"\"\"Group a list of strings into sublists of anagrams.\"\"\"\n",
+    "raw_prompt": "def group_anagrams(words):\n    \"\"\"Group a list of strings into sublists of anagrams.\"\"\"\n"
+  },
+  {
+    "id": "str_024",
+    "category": "string_list_manipulation",
+    "function_name": "is_subsequence",
+    "task": "Write a Python function `is_subsequence`: Return True if small is a subsequence of large.",
+    "signature": "def is_subsequence(small, large):",
+    "docstring": "Return True if small is a subsequence of large.",
+    "prompt": "# Task: Write a Python function `is_subsequence`: Return True if small is a subsequence of large.\n# Solution:\ndef is_subsequence(small, large):\n    \"\"\"Return True if small is a subsequence of large.\"\"\"\n",
+    "raw_prompt": "def is_subsequence(small, large):\n    \"\"\"Return True if small is a subsequence of large.\"\"\"\n"
+  },
+  {
+    "id": "str_025",
+    "category": "string_list_manipulation",
+    "function_name": "most_common_char",
+    "task": "Write a Python function `most_common_char`: Return the most frequently occurring character in non-empty string s.",
+    "signature": "def most_common_char(s):",
+    "docstring": "Return the most frequently occurring character in non-empty string s.",
+    "prompt": "# Task: Write a Python function `most_common_char`: Return the most frequently occurring character in non-empty string s.\n# Solution:\ndef most_common_char(s):\n    \"\"\"Return the most frequently occurring character in non-empty string s.\"\"\"\n",
+    "raw_prompt": "def most_common_char(s):\n    \"\"\"Return the most frequently occurring character in non-empty string s.\"\"\"\n"
+  },
+  {
+    "id": "str_026",
+    "category": "string_list_manipulation",
+    "function_name": "swap_case_manual",
+    "task": "Write a Python function `swap_case_manual`: Return string s with uppercase ASCII letters converted to lowercase and vice versa.",
+    "signature": "def swap_case_manual(s):",
+    "docstring": "Return string s with uppercase ASCII letters converted to lowercase and vice versa.",
+    "prompt": "# Task: Write a Python function `swap_case_manual`: Return string s with uppercase ASCII letters converted to lowercase and vice versa.\n# Solution:\ndef swap_case_manual(s):\n    \"\"\"Return string s with uppercase ASCII letters converted to lowercase and vice versa.\"\"\"\n",
+    "raw_prompt": "def swap_case_manual(s):\n    \"\"\"Return string s with uppercase ASCII letters converted to lowercase and vice versa.\"\"\"\n"
+  },
+  {
+    "id": "str_027",
+    "category": "string_list_manipulation",
+    "function_name": "pad_list",
+    "task": "Write a Python function `pad_list`: Return a copy of items right-padded with pad_value up to target_len.",
+    "signature": "def pad_list(items, target_len, pad_value=0):",
+    "docstring": "Return a copy of items right-padded with pad_value up to target_len.",
+    "prompt": "# Task: Write a Python function `pad_list`: Return a copy of items right-padded with pad_value up to target_len.\n# Solution:\ndef pad_list(items, target_len, pad_value=0):\n    \"\"\"Return a copy of items right-padded with pad_value up to target_len.\"\"\"\n",
+    "raw_prompt": "def pad_list(items, target_len, pad_value=0):\n    \"\"\"Return a copy of items right-padded with pad_value up to target_len.\"\"\"\n"
+  },
+  {
+    "id": "str_028",
+    "category": "string_list_manipulation",
+    "function_name": "sliding_ngrams",
+    "task": "Write a Python function `sliding_ngrams`: Return a list of all contiguous n-gram tuples from sequence tokens.",
+    "signature": "def sliding_ngrams(tokens, n):",
+    "docstring": "Return a list of all contiguous n-gram tuples from sequence tokens.",
+    "prompt": "# Task: Write a Python function `sliding_ngrams`: Return a list of all contiguous n-gram tuples from sequence tokens.\n# Solution:\ndef sliding_ngrams(tokens, n):\n    \"\"\"Return a list of all contiguous n-gram tuples from sequence tokens.\"\"\"\n",
+    "raw_prompt": "def sliding_ngrams(tokens, n):\n    \"\"\"Return a list of all contiguous n-gram tuples from sequence tokens.\"\"\"\n"
+  },
+  {
+    "id": "str_029",
+    "category": "string_list_manipulation",
+    "function_name": "second_largest",
+    "task": "Write a Python function `second_largest`: Return the second largest distinct number in nums, or None if fewer than two.",
+    "signature": "def second_largest(nums):",
+    "docstring": "Return the second largest distinct number in nums, or None if fewer than two.",
+    "prompt": "# Task: Write a Python function `second_largest`: Return the second largest distinct number in nums, or None if fewer than two.\n# Solution:\ndef second_largest(nums):\n    \"\"\"Return the second largest distinct number in nums, or None if fewer than two.\"\"\"\n",
+    "raw_prompt": "def second_largest(nums):\n    \"\"\"Return the second largest distinct number in nums, or None if fewer than two.\"\"\"\n"
+  },
+  {
+    "id": "str_030",
+    "category": "string_list_manipulation",
+    "function_name": "merge_sorted_lists",
+    "task": "Write a Python function `merge_sorted_lists`: Merge two sorted lists a and b into one sorted list in O(n + m) time.",
+    "signature": "def merge_sorted_lists(a, b):",
+    "docstring": "Merge two sorted lists a and b into one sorted list in O(n + m) time.",
+    "prompt": "# Task: Write a Python function `merge_sorted_lists`: Merge two sorted lists a and b into one sorted list in O(n + m) time.\n# Solution:\ndef merge_sorted_lists(a, b):\n    \"\"\"Merge two sorted lists a and b into one sorted list in O(n + m) time.\"\"\"\n",
+    "raw_prompt": "def merge_sorted_lists(a, b):\n    \"\"\"Merge two sorted lists a and b into one sorted list in O(n + m) time.\"\"\"\n"
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "function_name": "is_prime",
+    "task": "Write a Python function `is_prime`: Return True if integer n is a prime number, else False.",
+    "signature": "def is_prime(n):",
+    "docstring": "Return True if integer n is a prime number, else False.",
+    "prompt": "# Task: Write a Python function `is_prime`: Return True if integer n is a prime number, else False.\n# Solution:\ndef is_prime(n):\n    \"\"\"Return True if integer n is a prime number, else False.\"\"\"\n",
+    "raw_prompt": "def is_prime(n):\n    \"\"\"Return True if integer n is a prime number, else False.\"\"\"\n"
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "function_name": "sieve_of_eratosthenes",
+    "task": "Write a Python function `sieve_of_eratosthenes`: Return a sorted list of all prime numbers less than or equal to limit.",
+    "signature": "def sieve_of_eratosthenes(limit):",
+    "docstring": "Return a sorted list of all prime numbers less than or equal to limit.",
+    "prompt": "# Task: Write a Python function `sieve_of_eratosthenes`: Return a sorted list of all prime numbers less than or equal to limit.\n# Solution:\ndef sieve_of_eratosthenes(limit):\n    \"\"\"Return a sorted list of all prime numbers less than or equal to limit.\"\"\"\n",
+    "raw_prompt": "def sieve_of_eratosthenes(limit):\n    \"\"\"Return a sorted list of all prime numbers less than or equal to limit.\"\"\"\n"
+  },
+  {
+    "id": "math_003",
+    "category": "math",
+    "function_name": "prime_factors",
+    "task": "Write a Python function `prime_factors`: Return the prime factorization of positive integer n as a sorted list.",
+    "signature": "def prime_factors(n):",
+    "docstring": "Return the prime factorization of positive integer n as a sorted list.",
+    "prompt": "# Task: Write a Python function `prime_factors`: Return the prime factorization of positive integer n as a sorted list.\n# Solution:\ndef prime_factors(n):\n    \"\"\"Return the prime factorization of positive integer n as a sorted list.\"\"\"\n",
+    "raw_prompt": "def prime_factors(n):\n    \"\"\"Return the prime factorization of positive integer n as a sorted list.\"\"\"\n"
+  },
+  {
+    "id": "math_004",
+    "category": "math",
+    "function_name": "gcd_euclid",
+    "task": "Write a Python function `gcd_euclid`: Return the greatest common divisor of integers a and b using Euclid's algorithm.",
+    "signature": "def gcd_euclid(a, b):",
+    "docstring": "Return the greatest common divisor of integers a and b using Euclid's algorithm.",
+    "prompt": "# Task: Write a Python function `gcd_euclid`: Return the greatest common divisor of integers a and b using Euclid's algorithm.\n# Solution:\ndef gcd_euclid(a, b):\n    \"\"\"Return the greatest common divisor of integers a and b using Euclid's algorithm.\"\"\"\n",
+    "raw_prompt": "def gcd_euclid(a, b):\n    \"\"\"Return the greatest common divisor of integers a and b using Euclid's algorithm.\"\"\"\n"
+  },
+  {
+    "id": "math_005",
+    "category": "math",
+    "function_name": "lcm_pair",
+    "task": "Write a Python function `lcm_pair`: Return the least common multiple of two positive integers a and b.",
+    "signature": "def lcm_pair(a, b):",
+    "docstring": "Return the least common multiple of two positive integers a and b.",
+    "prompt": "# Task: Write a Python function `lcm_pair`: Return the least common multiple of two positive integers a and b.\n# Solution:\ndef lcm_pair(a, b):\n    \"\"\"Return the least common multiple of two positive integers a and b.\"\"\"\n",
+    "raw_prompt": "def lcm_pair(a, b):\n    \"\"\"Return the least common multiple of two positive integers a and b.\"\"\"\n"
+  },
+  {
+    "id": "math_006",
+    "category": "math",
+    "function_name": "mod_pow",
+    "task": "Write a Python function `mod_pow`: Compute (base ** exp) % mod efficiently using binary exponentiation.",
+    "signature": "def mod_pow(base, exp, mod):",
+    "docstring": "Compute (base ** exp) % mod efficiently using binary exponentiation.",
+    "prompt": "# Task: Write a Python function `mod_pow`: Compute (base ** exp) % mod efficiently using binary exponentiation.\n# Solution:\ndef mod_pow(base, exp, mod):\n    \"\"\"Compute (base ** exp) % mod efficiently using binary exponentiation.\"\"\"\n",
+    "raw_prompt": "def mod_pow(base, exp, mod):\n    \"\"\"Compute (base ** exp) % mod efficiently using binary exponentiation.\"\"\"\n"
+  },
+  {
+    "id": "math_007",
+    "category": "math",
+    "function_name": "is_power_of_two",
+    "task": "Write a Python function `is_power_of_two`: Return True if integer n is a positive power of two, else False.",
+    "signature": "def is_power_of_two(n):",
+    "docstring": "Return True if integer n is a positive power of two, else False.",
+    "prompt": "# Task: Write a Python function `is_power_of_two`: Return True if integer n is a positive power of two, else False.\n# Solution:\ndef is_power_of_two(n):\n    \"\"\"Return True if integer n is a positive power of two, else False.\"\"\"\n",
+    "raw_prompt": "def is_power_of_two(n):\n    \"\"\"Return True if integer n is a positive power of two, else False.\"\"\"\n"
+  },
+  {
+    "id": "math_008",
+    "category": "math",
+    "function_name": "integer_sqrt",
+    "task": "Write a Python function `integer_sqrt`: Return the floor of the square root of non-negative integer n without math.sqrt.",
+    "signature": "def integer_sqrt(n):",
+    "docstring": "Return the floor of the square root of non-negative integer n without math.sqrt.",
+    "prompt": "# Task: Write a Python function `integer_sqrt`: Return the floor of the square root of non-negative integer n without math.sqrt.\n# Solution:\ndef integer_sqrt(n):\n    \"\"\"Return the floor of the square root of non-negative integer n without math.sqrt.\"\"\"\n",
+    "raw_prompt": "def integer_sqrt(n):\n    \"\"\"Return the floor of the square root of non-negative integer n without math.sqrt.\"\"\"\n"
+  },
+  {
+    "id": "math_009",
+    "category": "math",
+    "function_name": "binomial_coeff",
+    "task": "Write a Python function `binomial_coeff`: Return the binomial coefficient 'n choose k'.",
+    "signature": "def binomial_coeff(n, k):",
+    "docstring": "Return the binomial coefficient 'n choose k'.",
+    "prompt": "# Task: Write a Python function `binomial_coeff`: Return the binomial coefficient 'n choose k'.\n# Solution:\ndef binomial_coeff(n, k):\n    \"\"\"Return the binomial coefficient 'n choose k'.\"\"\"\n",
+    "raw_prompt": "def binomial_coeff(n, k):\n    \"\"\"Return the binomial coefficient 'n choose k'.\"\"\"\n"
+  },
+  {
+    "id": "math_010",
+    "category": "math",
+    "function_name": "pascals_triangle",
+    "task": "Write a Python function `pascals_triangle`: Return the first num_rows rows of Pascal's triangle as a list of lists.",
+    "signature": "def pascals_triangle(num_rows):",
+    "docstring": "Return the first num_rows rows of Pascal's triangle as a list of lists.",
+    "prompt": "# Task: Write a Python function `pascals_triangle`: Return the first num_rows rows of Pascal's triangle as a list of lists.\n# Solution:\ndef pascals_triangle(num_rows):\n    \"\"\"Return the first num_rows rows of Pascal's triangle as a list of lists.\"\"\"\n",
+    "raw_prompt": "def pascals_triangle(num_rows):\n    \"\"\"Return the first num_rows rows of Pascal's triangle as a list of lists.\"\"\"\n"
+  },
+  {
+    "id": "math_011",
+    "category": "math",
+    "function_name": "fibonacci_iter",
+    "task": "Write a Python function `fibonacci_iter`: Return the nth Fibonacci number (0-indexed) using O(1) extra space.",
+    "signature": "def fibonacci_iter(n):",
+    "docstring": "Return the nth Fibonacci number (0-indexed) using O(1) extra space.",
+    "prompt": "# Task: Write a Python function `fibonacci_iter`: Return the nth Fibonacci number (0-indexed) using O(1) extra space.\n# Solution:\ndef fibonacci_iter(n):\n    \"\"\"Return the nth Fibonacci number (0-indexed) using O(1) extra space.\"\"\"\n",
+    "raw_prompt": "def fibonacci_iter(n):\n    \"\"\"Return the nth Fibonacci number (0-indexed) using O(1) extra space.\"\"\"\n"
+  },
+  {
+    "id": "math_012",
+    "category": "math",
+    "function_name": "sum_of_digits",
+    "task": "Write a Python function `sum_of_digits`: Return the sum of base-10 digits of integer abs(n).",
+    "signature": "def sum_of_digits(n):",
+    "docstring": "Return the sum of base-10 digits of integer abs(n).",
+    "prompt": "# Task: Write a Python function `sum_of_digits`: Return the sum of base-10 digits of integer abs(n).\n# Solution:\ndef sum_of_digits(n):\n    \"\"\"Return the sum of base-10 digits of integer abs(n).\"\"\"\n",
+    "raw_prompt": "def sum_of_digits(n):\n    \"\"\"Return the sum of base-10 digits of integer abs(n).\"\"\"\n"
+  },
+  {
+    "id": "math_013",
+    "category": "math",
+    "function_name": "is_armstrong_number",
+    "task": "Write a Python function `is_armstrong_number`: Return True if non-negative integer n equals the sum of its digits raised to digit count.",
+    "signature": "def is_armstrong_number(n):",
+    "docstring": "Return True if non-negative integer n equals the sum of its digits raised to digit count.",
+    "prompt": "# Task: Write a Python function `is_armstrong_number`: Return True if non-negative integer n equals the sum of its digits raised to digit count.\n# Solution:\ndef is_armstrong_number(n):\n    \"\"\"Return True if non-negative integer n equals the sum of its digits raised to digit count.\"\"\"\n",
+    "raw_prompt": "def is_armstrong_number(n):\n    \"\"\"Return True if non-negative integer n equals the sum of its digits raised to digit count.\"\"\"\n"
+  },
+  {
+    "id": "math_014",
+    "category": "math",
+    "function_name": "is_perfect_number",
+    "task": "Write a Python function `is_perfect_number`: Return True if positive integer n equals the sum of its proper divisors.",
+    "signature": "def is_perfect_number(n):",
+    "docstring": "Return True if positive integer n equals the sum of its proper divisors.",
+    "prompt": "# Task: Write a Python function `is_perfect_number`: Return True if positive integer n equals the sum of its proper divisors.\n# Solution:\ndef is_perfect_number(n):\n    \"\"\"Return True if positive integer n equals the sum of its proper divisors.\"\"\"\n",
+    "raw_prompt": "def is_perfect_number(n):\n    \"\"\"Return True if positive integer n equals the sum of its proper divisors.\"\"\"\n"
+  },
+  {
+    "id": "math_015",
+    "category": "math",
+    "function_name": "collatz_steps",
+    "task": "Write a Python function `collatz_steps`: Return the number of Collatz steps required for positive integer n to reach 1.",
+    "signature": "def collatz_steps(n):",
+    "docstring": "Return the number of Collatz steps required for positive integer n to reach 1.",
+    "prompt": "# Task: Write a Python function `collatz_steps`: Return the number of Collatz steps required for positive integer n to reach 1.\n# Solution:\ndef collatz_steps(n):\n    \"\"\"Return the number of Collatz steps required for positive integer n to reach 1.\"\"\"\n",
+    "raw_prompt": "def collatz_steps(n):\n    \"\"\"Return the number of Collatz steps required for positive integer n to reach 1.\"\"\"\n"
+  },
+  {
+    "id": "math_016",
+    "category": "math",
+    "function_name": "decimal_to_binary",
+    "task": "Write a Python function `decimal_to_binary`: Convert non-negative integer n to its binary string representation without bin().",
+    "signature": "def decimal_to_binary(n):",
+    "docstring": "Convert non-negative integer n to its binary string representation without bin().",
+    "prompt": "# Task: Write a Python function `decimal_to_binary`: Convert non-negative integer n to its binary string representation without bin().\n# Solution:\ndef decimal_to_binary(n):\n    \"\"\"Convert non-negative integer n to its binary string representation without bin().\"\"\"\n",
+    "raw_prompt": "def decimal_to_binary(n):\n    \"\"\"Convert non-negative integer n to its binary string representation without bin().\"\"\"\n"
+  },
+  {
+    "id": "math_017",
+    "category": "math",
+    "function_name": "binary_to_decimal",
+    "task": "Write a Python function `binary_to_decimal`: Convert a binary string of '0' and '1' characters into an integer.",
+    "signature": "def binary_to_decimal(bits):",
+    "docstring": "Convert a binary string of '0' and '1' characters into an integer.",
+    "prompt": "# Task: Write a Python function `binary_to_decimal`: Convert a binary string of '0' and '1' characters into an integer.\n# Solution:\ndef binary_to_decimal(bits):\n    \"\"\"Convert a binary string of '0' and '1' characters into an integer.\"\"\"\n",
+    "raw_prompt": "def binary_to_decimal(bits):\n    \"\"\"Convert a binary string of '0' and '1' characters into an integer.\"\"\"\n"
+  },
+  {
+    "id": "math_018",
+    "category": "math",
+    "function_name": "mean_median_mode",
+    "task": "Write a Python function `mean_median_mode`: Return a tuple (mean, median, mode) for a non-empty list of numbers.",
+    "signature": "def mean_median_mode(nums):",
+    "docstring": "Return a tuple (mean, median, mode) for a non-empty list of numbers.",
+    "prompt": "# Task: Write a Python function `mean_median_mode`: Return a tuple (mean, median, mode) for a non-empty list of numbers.\n# Solution:\ndef mean_median_mode(nums):\n    \"\"\"Return a tuple (mean, median, mode) for a non-empty list of numbers.\"\"\"\n",
+    "raw_prompt": "def mean_median_mode(nums):\n    \"\"\"Return a tuple (mean, median, mode) for a non-empty list of numbers.\"\"\"\n"
+  },
+  {
+    "id": "math_019",
+    "category": "math",
+    "function_name": "variance_population",
+    "task": "Write a Python function `variance_population`: Compute the population variance of a non-empty list of numbers.",
+    "signature": "def variance_population(nums):",
+    "docstring": "Compute the population variance of a non-empty list of numbers.",
+    "prompt": "# Task: Write a Python function `variance_population`: Compute the population variance of a non-empty list of numbers.\n# Solution:\ndef variance_population(nums):\n    \"\"\"Compute the population variance of a non-empty list of numbers.\"\"\"\n",
+    "raw_prompt": "def variance_population(nums):\n    \"\"\"Compute the population variance of a non-empty list of numbers.\"\"\"\n"
+  },
+  {
+    "id": "math_020",
+    "category": "math",
+    "function_name": "dot_product",
+    "task": "Write a Python function `dot_product`: Return the inner dot product of two equal-length numeric vectors u and v.",
+    "signature": "def dot_product(u, v):",
+    "docstring": "Return the inner dot product of two equal-length numeric vectors u and v.",
+    "prompt": "# Task: Write a Python function `dot_product`: Return the inner dot product of two equal-length numeric vectors u and v.\n# Solution:\ndef dot_product(u, v):\n    \"\"\"Return the inner dot product of two equal-length numeric vectors u and v.\"\"\"\n",
+    "raw_prompt": "def dot_product(u, v):\n    \"\"\"Return the inner dot product of two equal-length numeric vectors u and v.\"\"\"\n"
+  },
+  {
+    "id": "math_021",
+    "category": "math",
+    "function_name": "cosine_similarity",
+    "task": "Write a Python function `cosine_similarity`: Return the cosine similarity between two non-zero numeric vectors u and v.",
+    "signature": "def cosine_similarity(u, v):",
+    "docstring": "Return the cosine similarity between two non-zero numeric vectors u and v.",
+    "prompt": "# Task: Write a Python function `cosine_similarity`: Return the cosine similarity between two non-zero numeric vectors u and v.\n# Solution:\ndef cosine_similarity(u, v):\n    \"\"\"Return the cosine similarity between two non-zero numeric vectors u and v.\"\"\"\n",
+    "raw_prompt": "def cosine_similarity(u, v):\n    \"\"\"Return the cosine similarity between two non-zero numeric vectors u and v.\"\"\"\n"
+  },
+  {
+    "id": "math_022",
+    "category": "math",
+    "function_name": "euclidean_distance",
+    "task": "Write a Python function `euclidean_distance`: Return the Euclidean distance between two coordinate tuples p1 and p2.",
+    "signature": "def euclidean_distance(p1, p2):",
+    "docstring": "Return the Euclidean distance between two coordinate tuples p1 and p2.",
+    "prompt": "# Task: Write a Python function `euclidean_distance`: Return the Euclidean distance between two coordinate tuples p1 and p2.\n# Solution:\ndef euclidean_distance(p1, p2):\n    \"\"\"Return the Euclidean distance between two coordinate tuples p1 and p2.\"\"\"\n",
+    "raw_prompt": "def euclidean_distance(p1, p2):\n    \"\"\"Return the Euclidean distance between two coordinate tuples p1 and p2.\"\"\"\n"
+  },
+  {
+    "id": "math_023",
+    "category": "math",
+    "function_name": "evaluate_polynomial",
+    "task": "Write a Python function `evaluate_polynomial`: Evaluate polynomial with coefficients [c0, c1, ..., cn] at x using Horner's method.",
+    "signature": "def evaluate_polynomial(coeffs, x):",
+    "docstring": "Evaluate polynomial with coefficients [c0, c1, ..., cn] at x using Horner's method.",
+    "prompt": "# Task: Write a Python function `evaluate_polynomial`: Evaluate polynomial with coefficients [c0, c1, ..., cn] at x using Horner's method.\n# Solution:\ndef evaluate_polynomial(coeffs, x):\n    \"\"\"Evaluate polynomial with coefficients [c0, c1, ..., cn] at x using Horner's method.\"\"\"\n",
+    "raw_prompt": "def evaluate_polynomial(coeffs, x):\n    \"\"\"Evaluate polynomial with coefficients [c0, c1, ..., cn] at x using Horner's method.\"\"\"\n"
+  },
+  {
+    "id": "math_024",
+    "category": "math",
+    "function_name": "newton_sqrt",
+    "task": "Write a Python function `newton_sqrt`: Approximate sqrt(x) for x >= 0 using Newton-Raphson iteration.",
+    "signature": "def newton_sqrt(x, tol=1e-9):",
+    "docstring": "Approximate sqrt(x) for x >= 0 using Newton-Raphson iteration.",
+    "prompt": "# Task: Write a Python function `newton_sqrt`: Approximate sqrt(x) for x >= 0 using Newton-Raphson iteration.\n# Solution:\ndef newton_sqrt(x, tol=1e-9):\n    \"\"\"Approximate sqrt(x) for x >= 0 using Newton-Raphson iteration.\"\"\"\n",
+    "raw_prompt": "def newton_sqrt(x, tol=1e-9):\n    \"\"\"Approximate sqrt(x) for x >= 0 using Newton-Raphson iteration.\"\"\"\n"
+  },
+  {
+    "id": "math_025",
+    "category": "math",
+    "function_name": "trapezoidal_integral",
+    "task": "Write a Python function `trapezoidal_integral`: Estimate definite integral from evenly spaced samples ys with step dx.",
+    "signature": "def trapezoidal_integral(ys, dx):",
+    "docstring": "Estimate definite integral from evenly spaced samples ys with step dx.",
+    "prompt": "# Task: Write a Python function `trapezoidal_integral`: Estimate definite integral from evenly spaced samples ys with step dx.\n# Solution:\ndef trapezoidal_integral(ys, dx):\n    \"\"\"Estimate definite integral from evenly spaced samples ys with step dx.\"\"\"\n",
+    "raw_prompt": "def trapezoidal_integral(ys, dx):\n    \"\"\"Estimate definite integral from evenly spaced samples ys with step dx.\"\"\"\n"
+  },
+  {
+    "id": "math_026",
+    "category": "math",
+    "function_name": "softmax_scores",
+    "task": "Write a Python function `softmax_scores`: Compute numerically stable softmax probabilities for a list of floats.",
+    "signature": "def softmax_scores(logits):",
+    "docstring": "Compute numerically stable softmax probabilities for a list of floats.",
+    "prompt": "# Task: Write a Python function `softmax_scores`: Compute numerically stable softmax probabilities for a list of floats.\n# Solution:\ndef softmax_scores(logits):\n    \"\"\"Compute numerically stable softmax probabilities for a list of floats.\"\"\"\n",
+    "raw_prompt": "def softmax_scores(logits):\n    \"\"\"Compute numerically stable softmax probabilities for a list of floats.\"\"\"\n"
+  },
+  {
+    "id": "math_027",
+    "category": "math",
+    "function_name": "clamp_value",
+    "task": "Write a Python function `clamp_value`: Clamp numeric value x to the closed interval [low, high].",
+    "signature": "def clamp_value(x, low, high):",
+    "docstring": "Clamp numeric value x to the closed interval [low, high].",
+    "prompt": "# Task: Write a Python function `clamp_value`: Clamp numeric value x to the closed interval [low, high].\n# Solution:\ndef clamp_value(x, low, high):\n    \"\"\"Clamp numeric value x to the closed interval [low, high].\"\"\"\n",
+    "raw_prompt": "def clamp_value(x, low, high):\n    \"\"\"Clamp numeric value x to the closed interval [low, high].\"\"\"\n"
+  },
+  {
+    "id": "math_028",
+    "category": "math",
+    "function_name": "normalize_min_max",
+    "task": "Write a Python function `normalize_min_max`: Scale a list of numbers linearly into the [0.0, 1.0] range.",
+    "signature": "def normalize_min_max(nums):",
+    "docstring": "Scale a list of numbers linearly into the [0.0, 1.0] range.",
+    "prompt": "# Task: Write a Python function `normalize_min_max`: Scale a list of numbers linearly into the [0.0, 1.0] range.\n# Solution:\ndef normalize_min_max(nums):\n    \"\"\"Scale a list of numbers linearly into the [0.0, 1.0] range.\"\"\"\n",
+    "raw_prompt": "def normalize_min_max(nums):\n    \"\"\"Scale a list of numbers linearly into the [0.0, 1.0] range.\"\"\"\n"
+  },
+  {
+    "id": "math_029",
+    "category": "math",
+    "function_name": "roman_to_int",
+    "task": "Write a Python function `roman_to_int`: Convert a valid uppercase Roman numeral string s into an integer.",
+    "signature": "def roman_to_int(s):",
+    "docstring": "Convert a valid uppercase Roman numeral string s into an integer.",
+    "prompt": "# Task: Write a Python function `roman_to_int`: Convert a valid uppercase Roman numeral string s into an integer.\n# Solution:\ndef roman_to_int(s):\n    \"\"\"Convert a valid uppercase Roman numeral string s into an integer.\"\"\"\n",
+    "raw_prompt": "def roman_to_int(s):\n    \"\"\"Convert a valid uppercase Roman numeral string s into an integer.\"\"\"\n"
+  },
+  {
+    "id": "math_030",
+    "category": "math",
+    "function_name": "int_to_roman",
+    "task": "Write a Python function `int_to_roman`: Convert an integer n (1 <= n <= 3999) into a Roman numeral string.",
+    "signature": "def int_to_roman(n):",
+    "docstring": "Convert an integer n (1 <= n <= 3999) into a Roman numeral string.",
+    "prompt": "# Task: Write a Python function `int_to_roman`: Convert an integer n (1 <= n <= 3999) into a Roman numeral string.\n# Solution:\ndef int_to_roman(n):\n    \"\"\"Convert an integer n (1 <= n <= 3999) into a Roman numeral string.\"\"\"\n",
+    "raw_prompt": "def int_to_roman(n):\n    \"\"\"Convert an integer n (1 <= n <= 3999) into a Roman numeral string.\"\"\"\n"
+  },
+  {
+    "id": "rec_001",
+    "category": "recursion",
+    "function_name": "factorial_rec",
+    "task": "Write a Python function `factorial_rec`: Compute n! recursively for non-negative integer n.",
+    "signature": "def factorial_rec(n):",
+    "docstring": "Compute n! recursively for non-negative integer n.",
+    "prompt": "# Task: Write a Python function `factorial_rec`: Compute n! recursively for non-negative integer n.\n# Solution:\ndef factorial_rec(n):\n    \"\"\"Compute n! recursively for non-negative integer n.\"\"\"\n",
+    "raw_prompt": "def factorial_rec(n):\n    \"\"\"Compute n! recursively for non-negative integer n.\"\"\"\n"
+  },
+  {
+    "id": "rec_002",
+    "category": "recursion",
+    "function_name": "fibonacci_memo",
+    "task": "Write a Python function `fibonacci_memo`: Compute the nth Fibonacci number recursively using memoization.",
+    "signature": "def fibonacci_memo(n, memo=None):",
+    "docstring": "Compute the nth Fibonacci number recursively using memoization.",
+    "prompt": "# Task: Write a Python function `fibonacci_memo`: Compute the nth Fibonacci number recursively using memoization.\n# Solution:\ndef fibonacci_memo(n, memo=None):\n    \"\"\"Compute the nth Fibonacci number recursively using memoization.\"\"\"\n",
+    "raw_prompt": "def fibonacci_memo(n, memo=None):\n    \"\"\"Compute the nth Fibonacci number recursively using memoization.\"\"\"\n"
+  },
+  {
+    "id": "rec_003",
+    "category": "recursion",
+    "function_name": "power_rec",
+    "task": "Write a Python function `power_rec`: Compute base ** exp recursively using divide-and-conquer exponentiation.",
+    "signature": "def power_rec(base, exp):",
+    "docstring": "Compute base ** exp recursively using divide-and-conquer exponentiation.",
+    "prompt": "# Task: Write a Python function `power_rec`: Compute base ** exp recursively using divide-and-conquer exponentiation.\n# Solution:\ndef power_rec(base, exp):\n    \"\"\"Compute base ** exp recursively using divide-and-conquer exponentiation.\"\"\"\n",
+    "raw_prompt": "def power_rec(base, exp):\n    \"\"\"Compute base ** exp recursively using divide-and-conquer exponentiation.\"\"\"\n"
+  },
+  {
+    "id": "rec_004",
+    "category": "recursion",
+    "function_name": "sum_nested_list",
+    "task": "Write a Python function `sum_nested_list`: Recursively compute the sum of all numbers in an arbitrarily nested list.",
+    "signature": "def sum_nested_list(nested):",
+    "docstring": "Recursively compute the sum of all numbers in an arbitrarily nested list.",
+    "prompt": "# Task: Write a Python function `sum_nested_list`: Recursively compute the sum of all numbers in an arbitrarily nested list.\n# Solution:\ndef sum_nested_list(nested):\n    \"\"\"Recursively compute the sum of all numbers in an arbitrarily nested list.\"\"\"\n",
+    "raw_prompt": "def sum_nested_list(nested):\n    \"\"\"Recursively compute the sum of all numbers in an arbitrarily nested list.\"\"\"\n"
+  },
+  {
+    "id": "rec_005",
+    "category": "recursion",
+    "function_name": "flatten_nested_list",
+    "task": "Write a Python function `flatten_nested_list`: Recursively flatten an arbitrarily nested list into a single flat list.",
+    "signature": "def flatten_nested_list(nested):",
+    "docstring": "Recursively flatten an arbitrarily nested list into a single flat list.",
+    "prompt": "# Task: Write a Python function `flatten_nested_list`: Recursively flatten an arbitrarily nested list into a single flat list.\n# Solution:\ndef flatten_nested_list(nested):\n    \"\"\"Recursively flatten an arbitrarily nested list into a single flat list.\"\"\"\n",
+    "raw_prompt": "def flatten_nested_list(nested):\n    \"\"\"Recursively flatten an arbitrarily nested list into a single flat list.\"\"\"\n"
+  },
+  {
+    "id": "rec_006",
+    "category": "recursion",
+    "function_name": "max_depth_nested",
+    "task": "Write a Python function `max_depth_nested`: Recursively return the maximum nesting depth of a nested list.",
+    "signature": "def max_depth_nested(nested):",
+    "docstring": "Recursively return the maximum nesting depth of a nested list.",
+    "prompt": "# Task: Write a Python function `max_depth_nested`: Recursively return the maximum nesting depth of a nested list.\n# Solution:\ndef max_depth_nested(nested):\n    \"\"\"Recursively return the maximum nesting depth of a nested list.\"\"\"\n",
+    "raw_prompt": "def max_depth_nested(nested):\n    \"\"\"Recursively return the maximum nesting depth of a nested list.\"\"\"\n"
+  },
+  {
+    "id": "rec_007",
+    "category": "recursion",
+    "function_name": "reverse_string_rec",
+    "task": "Write a Python function `reverse_string_rec`: Return the reverse of string s using recursion.",
+    "signature": "def reverse_string_rec(s):",
+    "docstring": "Return the reverse of string s using recursion.",
+    "prompt": "# Task: Write a Python function `reverse_string_rec`: Return the reverse of string s using recursion.\n# Solution:\ndef reverse_string_rec(s):\n    \"\"\"Return the reverse of string s using recursion.\"\"\"\n",
+    "raw_prompt": "def reverse_string_rec(s):\n    \"\"\"Return the reverse of string s using recursion.\"\"\"\n"
+  },
+  {
+    "id": "rec_008",
+    "category": "recursion",
+    "function_name": "is_palindrome_rec",
+    "task": "Write a Python function `is_palindrome_rec`: Recursively check whether string s is a palindrome.",
+    "signature": "def is_palindrome_rec(s):",
+    "docstring": "Recursively check whether string s is a palindrome.",
+    "prompt": "# Task: Write a Python function `is_palindrome_rec`: Recursively check whether string s is a palindrome.\n# Solution:\ndef is_palindrome_rec(s):\n    \"\"\"Recursively check whether string s is a palindrome.\"\"\"\n",
+    "raw_prompt": "def is_palindrome_rec(s):\n    \"\"\"Recursively check whether string s is a palindrome.\"\"\"\n"
+  },
+  {
+    "id": "rec_009",
+    "category": "recursion",
+    "function_name": "gcd_rec",
+    "task": "Write a Python function `gcd_rec`: Recursively compute the greatest common divisor of integers a and b.",
+    "signature": "def gcd_rec(a, b):",
+    "docstring": "Recursively compute the greatest common divisor of integers a and b.",
+    "prompt": "# Task: Write a Python function `gcd_rec`: Recursively compute the greatest common divisor of integers a and b.\n# Solution:\ndef gcd_rec(a, b):\n    \"\"\"Recursively compute the greatest common divisor of integers a and b.\"\"\"\n",
+    "raw_prompt": "def gcd_rec(a, b):\n    \"\"\"Recursively compute the greatest common divisor of integers a and b.\"\"\"\n"
+  },
+  {
+    "id": "rec_010",
+    "category": "recursion",
+    "function_name": "binary_search_rec",
+    "task": "Write a Python function `binary_search_rec`: Recursively find target in sorted list arr and return its index or -1.",
+    "signature": "def binary_search_rec(arr, target, low=0, high=None):",
+    "docstring": "Recursively find target in sorted list arr and return its index or -1.",
+    "prompt": "# Task: Write a Python function `binary_search_rec`: Recursively find target in sorted list arr and return its index or -1.\n# Solution:\ndef binary_search_rec(arr, target, low=0, high=None):\n    \"\"\"Recursively find target in sorted list arr and return its index or -1.\"\"\"\n",
+    "raw_prompt": "def binary_search_rec(arr, target, low=0, high=None):\n    \"\"\"Recursively find target in sorted list arr and return its index or -1.\"\"\"\n"
+  },
+  {
+    "id": "rec_011",
+    "category": "recursion",
+    "function_name": "merge_sort",
+    "task": "Write a Python function `merge_sort`: Sort list arr in ascending order using recursive merge sort.",
+    "signature": "def merge_sort(arr):",
+    "docstring": "Sort list arr in ascending order using recursive merge sort.",
+    "prompt": "# Task: Write a Python function `merge_sort`: Sort list arr in ascending order using recursive merge sort.\n# Solution:\ndef merge_sort(arr):\n    \"\"\"Sort list arr in ascending order using recursive merge sort.\"\"\"\n",
+    "raw_prompt": "def merge_sort(arr):\n    \"\"\"Sort list arr in ascending order using recursive merge sort.\"\"\"\n"
+  },
+  {
+    "id": "rec_012",
+    "category": "recursion",
+    "function_name": "quick_sort",
+    "task": "Write a Python function `quick_sort`: Return a sorted copy of list arr using recursive quicksort.",
+    "signature": "def quick_sort(arr):",
+    "docstring": "Return a sorted copy of list arr using recursive quicksort.",
+    "prompt": "# Task: Write a Python function `quick_sort`: Return a sorted copy of list arr using recursive quicksort.\n# Solution:\ndef quick_sort(arr):\n    \"\"\"Return a sorted copy of list arr using recursive quicksort.\"\"\"\n",
+    "raw_prompt": "def quick_sort(arr):\n    \"\"\"Return a sorted copy of list arr using recursive quicksort.\"\"\"\n"
+  },
+  {
+    "id": "rec_013",
+    "category": "recursion",
+    "function_name": "generate_subsets",
+    "task": "Write a Python function `generate_subsets`: Return all subsets (the power set) of list nums using recursion/backtracking.",
+    "signature": "def generate_subsets(nums):",
+    "docstring": "Return all subsets (the power set) of list nums using recursion/backtracking.",
+    "prompt": "# Task: Write a Python function `generate_subsets`: Return all subsets (the power set) of list nums using recursion/backtracking.\n# Solution:\ndef generate_subsets(nums):\n    \"\"\"Return all subsets (the power set) of list nums using recursion/backtracking.\"\"\"\n",
+    "raw_prompt": "def generate_subsets(nums):\n    \"\"\"Return all subsets (the power set) of list nums using recursion/backtracking.\"\"\"\n"
+  },
+  {
+    "id": "rec_014",
+    "category": "recursion",
+    "function_name": "generate_permutations",
+    "task": "Write a Python function `generate_permutations`: Return all permutations of list nums using backtracking.",
+    "signature": "def generate_permutations(nums):",
+    "docstring": "Return all permutations of list nums using backtracking.",
+    "prompt": "# Task: Write a Python function `generate_permutations`: Return all permutations of list nums using backtracking.\n# Solution:\ndef generate_permutations(nums):\n    \"\"\"Return all permutations of list nums using backtracking.\"\"\"\n",
+    "raw_prompt": "def generate_permutations(nums):\n    \"\"\"Return all permutations of list nums using backtracking.\"\"\"\n"
+  },
+  {
+    "id": "rec_015",
+    "category": "recursion",
+    "function_name": "generate_combinations",
+    "task": "Write a Python function `generate_combinations`: Return all k-element combinations chosen from list nums.",
+    "signature": "def generate_combinations(nums, k):",
+    "docstring": "Return all k-element combinations chosen from list nums.",
+    "prompt": "# Task: Write a Python function `generate_combinations`: Return all k-element combinations chosen from list nums.\n# Solution:\ndef generate_combinations(nums, k):\n    \"\"\"Return all k-element combinations chosen from list nums.\"\"\"\n",
+    "raw_prompt": "def generate_combinations(nums, k):\n    \"\"\"Return all k-element combinations chosen from list nums.\"\"\"\n"
+  },
+  {
+    "id": "rec_016",
+    "category": "recursion",
+    "function_name": "generate_parentheses",
+    "task": "Write a Python function `generate_parentheses`: Return all valid strings of n pairs of well-formed parentheses.",
+    "signature": "def generate_parentheses(n):",
+    "docstring": "Return all valid strings of n pairs of well-formed parentheses.",
+    "prompt": "# Task: Write a Python function `generate_parentheses`: Return all valid strings of n pairs of well-formed parentheses.\n# Solution:\ndef generate_parentheses(n):\n    \"\"\"Return all valid strings of n pairs of well-formed parentheses.\"\"\"\n",
+    "raw_prompt": "def generate_parentheses(n):\n    \"\"\"Return all valid strings of n pairs of well-formed parentheses.\"\"\"\n"
+  },
+  {
+    "id": "rec_017",
+    "category": "recursion",
+    "function_name": "combination_sum",
+    "task": "Write a Python function `combination_sum`: Return all unique combinations of candidates summing to target (reuse allowed).",
+    "signature": "def combination_sum(candidates, target):",
+    "docstring": "Return all unique combinations of candidates summing to target (reuse allowed).",
+    "prompt": "# Task: Write a Python function `combination_sum`: Return all unique combinations of candidates summing to target (reuse allowed).\n# Solution:\ndef combination_sum(candidates, target):\n    \"\"\"Return all unique combinations of candidates summing to target (reuse allowed).\"\"\"\n",
+    "raw_prompt": "def combination_sum(candidates, target):\n    \"\"\"Return all unique combinations of candidates summing to target (reuse allowed).\"\"\"\n"
+  },
+  {
+    "id": "rec_018",
+    "category": "recursion",
+    "function_name": "tower_of_hanoi",
+    "task": "Write a Python function `tower_of_hanoi`: Return the ordered list of (from_peg, to_peg) moves to solve Tower of Hanoi.",
+    "signature": "def tower_of_hanoi(n, source='A', target='C', aux='B'):",
+    "docstring": "Return the ordered list of (from_peg, to_peg) moves to solve Tower of Hanoi.",
+    "prompt": "# Task: Write a Python function `tower_of_hanoi`: Return the ordered list of (from_peg, to_peg) moves to solve Tower of Hanoi.\n# Solution:\ndef tower_of_hanoi(n, source='A', target='C', aux='B'):\n    \"\"\"Return the ordered list of (from_peg, to_peg) moves to solve Tower of Hanoi.\"\"\"\n",
+    "raw_prompt": "def tower_of_hanoi(n, source='A', target='C', aux='B'):\n    \"\"\"Return the ordered list of (from_peg, to_peg) moves to solve Tower of Hanoi.\"\"\"\n"
+  },
+  {
+    "id": "rec_019",
+    "category": "recursion",
+    "function_name": "count_ways_stairs",
+    "task": "Write a Python function `count_ways_stairs`: Recursively count distinct ways to climb n stairs taking 1 or 2 steps at a time.",
+    "signature": "def count_ways_stairs(n, memo=None):",
+    "docstring": "Recursively count distinct ways to climb n stairs taking 1 or 2 steps at a time.",
+    "prompt": "# Task: Write a Python function `count_ways_stairs`: Recursively count distinct ways to climb n stairs taking 1 or 2 steps at a time.\n# Solution:\ndef count_ways_stairs(n, memo=None):\n    \"\"\"Recursively count distinct ways to climb n stairs taking 1 or 2 steps at a time.\"\"\"\n",
+    "raw_prompt": "def count_ways_stairs(n, memo=None):\n    \"\"\"Recursively count distinct ways to climb n stairs taking 1 or 2 steps at a time.\"\"\"\n"
+  },
+  {
+    "id": "rec_020",
+    "category": "recursion",
+    "function_name": "tree_height",
+    "task": "Write a Python function `tree_height`: Recursively return the height (max root-to-leaf node count) of a binary tree.",
+    "signature": "def tree_height(root):",
+    "docstring": "Recursively return the height (max root-to-leaf node count) of a binary tree.",
+    "prompt": "# Task: Write a Python function `tree_height`: Recursively return the height (max root-to-leaf node count) of a binary tree.\n# Solution:\ndef tree_height(root):\n    \"\"\"Recursively return the height (max root-to-leaf node count) of a binary tree.\"\"\"\n",
+    "raw_prompt": "def tree_height(root):\n    \"\"\"Recursively return the height (max root-to-leaf node count) of a binary tree.\"\"\"\n"
+  },
+  {
+    "id": "rec_021",
+    "category": "recursion",
+    "function_name": "tree_inorder",
+    "task": "Write a Python function `tree_inorder`: Return the inorder traversal list of values of a binary tree recursively.",
+    "signature": "def tree_inorder(root):",
+    "docstring": "Return the inorder traversal list of values of a binary tree recursively.",
+    "prompt": "# Task: Write a Python function `tree_inorder`: Return the inorder traversal list of values of a binary tree recursively.\n# Solution:\ndef tree_inorder(root):\n    \"\"\"Return the inorder traversal list of values of a binary tree recursively.\"\"\"\n",
+    "raw_prompt": "def tree_inorder(root):\n    \"\"\"Return the inorder traversal list of values of a binary tree recursively.\"\"\"\n"
+  },
+  {
+    "id": "rec_022",
+    "category": "recursion",
+    "function_name": "tree_preorder",
+    "task": "Write a Python function `tree_preorder`: Return the preorder traversal list of values of a binary tree recursively.",
+    "signature": "def tree_preorder(root):",
+    "docstring": "Return the preorder traversal list of values of a binary tree recursively.",
+    "prompt": "# Task: Write a Python function `tree_preorder`: Return the preorder traversal list of values of a binary tree recursively.\n# Solution:\ndef tree_preorder(root):\n    \"\"\"Return the preorder traversal list of values of a binary tree recursively.\"\"\"\n",
+    "raw_prompt": "def tree_preorder(root):\n    \"\"\"Return the preorder traversal list of values of a binary tree recursively.\"\"\"\n"
+  },
+  {
+    "id": "rec_023",
+    "category": "recursion",
+    "function_name": "tree_postorder",
+    "task": "Write a Python function `tree_postorder`: Return the postorder traversal list of values of a binary tree recursively.",
+    "signature": "def tree_postorder(root):",
+    "docstring": "Return the postorder traversal list of values of a binary tree recursively.",
+    "prompt": "# Task: Write a Python function `tree_postorder`: Return the postorder traversal list of values of a binary tree recursively.\n# Solution:\ndef tree_postorder(root):\n    \"\"\"Return the postorder traversal list of values of a binary tree recursively.\"\"\"\n",
+    "raw_prompt": "def tree_postorder(root):\n    \"\"\"Return the postorder traversal list of values of a binary tree recursively.\"\"\"\n"
+  },
+  {
+    "id": "rec_024",
+    "category": "recursion",
+    "function_name": "is_same_tree",
+    "task": "Write a Python function `is_same_tree`: Recursively return True if two binary trees p and q are structurally identical with equal values.",
+    "signature": "def is_same_tree(p, q):",
+    "docstring": "Recursively return True if two binary trees p and q are structurally identical with equal values.",
+    "prompt": "# Task: Write a Python function `is_same_tree`: Recursively return True if two binary trees p and q are structurally identical with equal values.\n# Solution:\ndef is_same_tree(p, q):\n    \"\"\"Recursively return True if two binary trees p and q are structurally identical with equal values.\"\"\"\n",
+    "raw_prompt": "def is_same_tree(p, q):\n    \"\"\"Recursively return True if two binary trees p and q are structurally identical with equal values.\"\"\"\n"
+  },
+  {
+    "id": "rec_025",
+    "category": "recursion",
+    "function_name": "invert_binary_tree",
+    "task": "Write a Python function `invert_binary_tree`: Recursively mirror a binary tree by swapping left and right subtrees.",
+    "signature": "def invert_binary_tree(root):",
+    "docstring": "Recursively mirror a binary tree by swapping left and right subtrees.",
+    "prompt": "# Task: Write a Python function `invert_binary_tree`: Recursively mirror a binary tree by swapping left and right subtrees.\n# Solution:\ndef invert_binary_tree(root):\n    \"\"\"Recursively mirror a binary tree by swapping left and right subtrees.\"\"\"\n",
+    "raw_prompt": "def invert_binary_tree(root):\n    \"\"\"Recursively mirror a binary tree by swapping left and right subtrees.\"\"\"\n"
+  },
+  {
+    "id": "rec_026",
+    "category": "recursion",
+    "function_name": "has_path_sum",
+    "task": "Write a Python function `has_path_sum`: Recursively check if a binary tree has a root-to-leaf path summing to target_sum.",
+    "signature": "def has_path_sum(root, target_sum):",
+    "docstring": "Recursively check if a binary tree has a root-to-leaf path summing to target_sum.",
+    "prompt": "# Task: Write a Python function `has_path_sum`: Recursively check if a binary tree has a root-to-leaf path summing to target_sum.\n# Solution:\ndef has_path_sum(root, target_sum):\n    \"\"\"Recursively check if a binary tree has a root-to-leaf path summing to target_sum.\"\"\"\n",
+    "raw_prompt": "def has_path_sum(root, target_sum):\n    \"\"\"Recursively check if a binary tree has a root-to-leaf path summing to target_sum.\"\"\"\n"
+  },
+  {
+    "id": "rec_027",
+    "category": "recursion",
+    "function_name": "count_islands_dfs",
+    "task": "Write a Python function `count_islands_dfs`: Count connected islands of '1's in a 2D grid using recursive DFS flood fill.",
+    "signature": "def count_islands_dfs(grid):",
+    "docstring": "Count connected islands of '1's in a 2D grid using recursive DFS flood fill.",
+    "prompt": "# Task: Write a Python function `count_islands_dfs`: Count connected islands of '1's in a 2D grid using recursive DFS flood fill.\n# Solution:\ndef count_islands_dfs(grid):\n    \"\"\"Count connected islands of '1's in a 2D grid using recursive DFS flood fill.\"\"\"\n",
+    "raw_prompt": "def count_islands_dfs(grid):\n    \"\"\"Count connected islands of '1's in a 2D grid using recursive DFS flood fill.\"\"\"\n"
+  },
+  {
+    "id": "rec_028",
+    "category": "recursion",
+    "function_name": "word_search_grid",
+    "task": "Write a Python function `word_search_grid`: Return True if word can be traced via adjacent cells in 2D character board.",
+    "signature": "def word_search_grid(board, word):",
+    "docstring": "Return True if word can be traced via adjacent cells in 2D character board.",
+    "prompt": "# Task: Write a Python function `word_search_grid`: Return True if word can be traced via adjacent cells in 2D character board.\n# Solution:\ndef word_search_grid(board, word):\n    \"\"\"Return True if word can be traced via adjacent cells in 2D character board.\"\"\"\n",
+    "raw_prompt": "def word_search_grid(board, word):\n    \"\"\"Return True if word can be traced via adjacent cells in 2D character board.\"\"\"\n"
+  },
+  {
+    "id": "rec_029",
+    "category": "recursion",
+    "function_name": "n_queens_count",
+    "task": "Write a Python function `n_queens_count`: Return the number of distinct solutions to the n-queens puzzle via backtracking.",
+    "signature": "def n_queens_count(n):",
+    "docstring": "Return the number of distinct solutions to the n-queens puzzle via backtracking.",
+    "prompt": "# Task: Write a Python function `n_queens_count`: Return the number of distinct solutions to the n-queens puzzle via backtracking.\n# Solution:\ndef n_queens_count(n):\n    \"\"\"Return the number of distinct solutions to the n-queens puzzle via backtracking.\"\"\"\n",
+    "raw_prompt": "def n_queens_count(n):\n    \"\"\"Return the number of distinct solutions to the n-queens puzzle via backtracking.\"\"\"\n"
+  },
+  {
+    "id": "rec_030",
+    "category": "recursion",
+    "function_name": "nested_dict_paths",
+    "task": "Write a Python function `nested_dict_paths`: Recursively return all dot-separated key paths to leaf values in a nested dictionary.",
+    "signature": "def nested_dict_paths(d, prefix=''):",
+    "docstring": "Recursively return all dot-separated key paths to leaf values in a nested dictionary.",
+    "prompt": "# Task: Write a Python function `nested_dict_paths`: Recursively return all dot-separated key paths to leaf values in a nested dictionary.\n# Solution:\ndef nested_dict_paths(d, prefix=''):\n    \"\"\"Recursively return all dot-separated key paths to leaf values in a nested dictionary.\"\"\"\n",
+    "raw_prompt": "def nested_dict_paths(d, prefix=''):\n    \"\"\"Recursively return all dot-separated key paths to leaf values in a nested dictionary.\"\"\"\n"
+  }
+]
