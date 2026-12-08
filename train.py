@@ -1,4 +1,4 @@
-"""Production-quality research training script for AgentCraft GPT ablations.
+"""Production-quality research training script for NanoCodeLM ablations.
 
 Features:
   - Mixed precision (`torch.amp.autocast` + `GradScaler`) optimized for Colab T4 GPUs
@@ -476,7 +476,7 @@ def run_training(config: ExperimentConfig) -> dict[str, Any]:
 
 def build_arg_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Train AgentCraft GPT / Llama causal LM with controlled ablation support."
+        description="Train NanoCodeLM (GPT-2 / Llama) causal LM with controlled ablation support."
     )
     parser.add_argument(
         "--preset",

@@ -1,10 +1,10 @@
-# AgentCraftGPT
+# NanoCodeLM
 
-AgentCraftGPT is a ~30M-parameter causal language model implemented from scratch in PyTorch and trained on a 4.25M-token Python code corpus (`agent_code_input.txt`, 18,612 unique task-solution programs, 11.21 MB UTF-8). This repository refactors an initial Colab prototype (`Agent_Craft_GPT.ipynb`) into a modular codebase to test two controlled research questions: (1) how modern Llama-style architectural components (RoPE, RMSNorm, SwiGLU) compare against a GPT-2 baseline at a matched ~30M parameter budget, and (2) whether replacing GPT-2's 50,257-token vocabulary with a domain-specific 8,192-token Python BPE tokenizer and reallocating the freed embedding parameters into deeper/wider Transformer blocks improves Bits-Per-Byte (BPB) and downstream Python syntax validity.
+NanoCodeLM is a ~30M-parameter causal language model implemented from scratch in PyTorch and trained on a 4.25M-token Python code corpus (`agent_code_input.txt`, 18,612 unique task-solution programs, 11.21 MB UTF-8). This repository refactors an initial Colab prototype (`NanoCodeLM_v1_prototype.ipynb`) into a modular codebase to test two controlled research questions: (1) how modern Llama-style architectural components (RoPE, RMSNorm, SwiGLU) compare against a GPT-2 baseline at a matched ~30M parameter budget, and (2) whether replacing GPT-2's 50,257-token vocabulary with a domain-specific 8,192-token Python BPE tokenizer and reallocating the freed embedding parameters into deeper/wider Transformer blocks improves Bits-Per-Byte (BPB) and downstream Python syntax validity.
 
 ## Why This Study (Motivation & v1 Engineering Fixes)
 
-Inspecting the initial notebook prototype (`Agent_Craft_GPT.ipynb`) revealed two core issues that had to be resolved before running controlled comparisons:
+Inspecting the initial notebook prototype (`NanoCodeLM_v1_prototype.ipynb`) revealed two core issues that had to be resolved before running controlled comparisons:
 
 1. **Step-0 loss instability (`191.29` vs. `ln(50257) = 10.82`):** PyTorch initializes `nn.Embedding` weights from `N(0, 1)`. Because `lm_head.weight` was tied directly to `w_te.weight`, initial output logits scaled with `sqrt(d_model)`, producing a step-0 cross-entropy loss of `191.29`. In `model.py`, all `Linear` and `Embedding` weights are initialized from `N(0, 0.02)`, biases are zeroed, and residual output projections (`o_proj`, `out_proj`, `down_proj`) are scaled by `0.02 / sqrt(2 * n_layer)`. Across all v2 runs, step-0 validation loss dropped to `10.56–10.76` for 50k vocab (`ln(50257) = 10.8249`) and `9.07–9.09` for 8k vocab (`ln(8192) = 9.0109`).
 2. **Embedding bottleneck and data pipeline bugs:** With `d_model = 384` and GPT-2's 50,257-token vocabulary, `19.40M` of the `30.04M` total parameters (`64.56%`) sit inside the embedding tables rather than the Transformer blocks. In addition, the v1 notebook had no held-out validation split and used a `stride=1` sliding window (`AbsDataset`), repeating every interior token 256 times per epoch. In v2, `dataset.py` splits raw code at `<|endoftext|>` document boundaries (90% train / 10% validation) before tokenization, verifies zero document overlap with SHA-256 hashes, uses non-overlapping chunking for exact validation coverage, and uses random-offset strided windows for training.
@@ -85,7 +85,7 @@ Key error analysis takeaways:
 ### Directory Structure
 
 ```text
-AgentCraft/
+NanoCodeLM/
 ├── config.py                   # Dataclass configs and the 4 controlled ablation presets
 ├── tokenizer.py                # Unified tiktoken GPT-2 and custom Byte-Level Python BPE wrapper
 ├── dataset.py                  # Leak-free document split, SHA-256 checks, and chunked dataset
@@ -106,9 +106,11 @@ AgentCraft/
 
 ### Commands
 
-Install dependencies and run the unit test suite:
+Clone the repository, install dependencies, and run the unit test suite:
 
 ```bash
+git clone https://github.com/omarwael-24/NanoCodeLM.git
+cd NanoCodeLM
 pip install -r requirements.txt
 pytest -v tests/test_sanity.py
 ```

@@ -1,6 +1,6 @@
 """Quantitative Python code evaluation and AST error taxonomy suite.
 
-Evaluates a trained AgentCraft checkpoint on the 150-prompt Python function benchmark
+Evaluates a trained NanoCodeLM checkpoint on the 150-prompt Python function benchmark
 across a configurable grid of decoding hyperparameters (`temperature` x `top_k`),
 extracting generated functions up to stop/dedent boundaries and classifying syntax
 errors via Python's `ast.parse()`.
@@ -402,7 +402,7 @@ def run_evaluation(
 
 def build_arg_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Run quantitative Python AST syntax evaluation and error analysis."
+        description="Run NanoCodeLM quantitative Python AST syntax evaluation and error analysis."
     )
     parser.add_argument(
         "--checkpoint",

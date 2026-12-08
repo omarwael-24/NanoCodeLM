@@ -1,4 +1,4 @@
-"""Dataclass-based configuration for AgentCraft GPT experiments and ablations."""
+"""Dataclass-based configuration for NanoCodeLM experiments and ablations."""
 
 from __future__ import annotations
 

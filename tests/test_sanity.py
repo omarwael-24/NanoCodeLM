@@ -1,4 +1,4 @@
-"""Unit and sanity tests for AgentCraft GPT/Llama research repository."""
+"""Unit and sanity tests for NanoCodeLM research repository."""
 
 from __future__ import annotations
 

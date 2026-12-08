@@ -1,4 +1,4 @@
-"""Publication-quality visualization and Markdown table generator for AgentCraft.
+"""Publication-quality visualization and Markdown table generator for NanoCodeLM.
 
 Reads `results/*/metrics.json` and `results/*/eval_summary.json`, generates Matplotlib
 figures in `assets/`, and prints populated GitHub-flavored Markdown tables ready to
@@ -440,7 +440,7 @@ def run_visualization(
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Generate publication-quality Matplotlib figures and Markdown tables."
+        description="Generate NanoCodeLM Matplotlib figures and Markdown tables."
     )
     parser.add_argument("--results-dir", type=str, default="results")
     parser.add_argument("--assets-dir", type=str, default="assets")
