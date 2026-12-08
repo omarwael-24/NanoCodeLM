@@ -1,0 +1,13 @@
+exp_name,temperature,top_k,num_prompts,num_valid,syntax_validity_rate,indentation_error,unclosed_delimiter,invalid_syntax,empty_or_truncated
+llama_8k_same_arch,0.2,10,150,0,0.0,23,1,0,126
+llama_8k_same_arch,0.2,40,150,0,0.0,30,0,0,120
+llama_8k_same_arch,0.2,100,150,0,0.0,21,1,0,128
+llama_8k_same_arch,0.5,10,150,1,0.67,36,0,0,113
+llama_8k_same_arch,0.5,40,150,0,0.0,36,0,0,114
+llama_8k_same_arch,0.5,100,150,0,0.0,31,1,0,118
+llama_8k_same_arch,0.8,10,150,1,0.67,54,0,3,92
+llama_8k_same_arch,0.8,40,150,0,0.0,60,2,1,87
+llama_8k_same_arch,0.8,100,150,0,0.0,48,2,1,99
+llama_8k_same_arch,1.0,10,150,0,0.0,60,2,1,87
+llama_8k_same_arch,1.0,40,150,1,0.67,64,3,1,81
+llama_8k_same_arch,1.0,100,150,1,0.67,63,2,3,81

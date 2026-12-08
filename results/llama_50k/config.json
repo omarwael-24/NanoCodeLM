@@ -1,0 +1,63 @@
+{
+  "model": {
+    "arch": "llama",
+    "vocab_size": 50257,
+    "n_embd": 384,
+    "n_head": 6,
+    "n_layer": 6,
+    "block_size": 256,
+    "dropout": 0.1,
+    "ffn_hidden_dim": 1024,
+    "bias": false,
+    "norm_eps": 1e-05,
+    "rope_theta": 10000.0
+  },
+  "tokenizer": {
+    "kind": "gpt2",
+    "vocab_size": 50257,
+    "eot_token": "<|endoftext|>",
+    "min_frequency": 2,
+    "tokenizer_path": null
+  },
+  "train": {
+    "data_path": "agent_code_input.txt",
+    "output_dir": "results",
+    "exp_name": "llama_50k",
+    "val_fraction": 0.1,
+    "seed": 42,
+    "batch_size": 32,
+    "grad_accum_steps": 1,
+    "max_steps": 3000,
+    "lr": 0.0006,
+    "min_lr": 6e-05,
+    "warmup_steps": 150,
+    "weight_decay": 0.1,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "grad_clip": 1.0,
+    "eval_interval": 250,
+    "log_interval": 50,
+    "stride": null,
+    "random_offset": true,
+    "precision": "auto",
+    "num_workers": 0
+  },
+  "evaluation": {
+    "benchmark_path": "benchmarks/python_prompts.json",
+    "temperatures": [
+      0.2,
+      0.5,
+      0.8,
+      1.0
+    ],
+    "top_ks": [
+      10,
+      40,
+      100
+    ],
+    "max_new_tokens": 128,
+    "seed": 42,
+    "max_prompts": null,
+    "prompt_format": "corpus"
+  }
+}

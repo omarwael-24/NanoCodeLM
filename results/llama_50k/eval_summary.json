@@ -1,0 +1,354 @@
+{
+  "exp_name": "llama_50k",
+  "arch": "llama",
+  "tokenizer": "gpt2",
+  "vocab_size": 50257,
+  "checkpoint": "results/llama_50k/best_model.pt",
+  "benchmark_path": "benchmarks/python_prompts.json",
+  "num_prompts": 150,
+  "prompt_format": "corpus",
+  "max_new_tokens": 128,
+  "temperatures": [
+    0.2,
+    0.5,
+    0.8,
+    1.0
+  ],
+  "top_ks": [
+    10,
+    40,
+    100
+  ],
+  "best_decoding": {
+    "temperature": 0.5,
+    "top_k": 40,
+    "syntax_validity_rate": 90.67
+  },
+  "mean_syntax_validity_rate": 78.67,
+  "aggregate_error_counts": {
+    "indentation_error": 106,
+    "unclosed_delimiter": 144,
+    "invalid_syntax": 132,
+    "empty_or_truncated": 2
+  },
+  "aggregate_error_share_of_invalid_pct": {
+    "indentation_error": 27.6,
+    "unclosed_delimiter": 37.5,
+    "invalid_syntax": 34.38,
+    "empty_or_truncated": 0.52
+  },
+  "grid": [
+    {
+      "temperature": 0.2,
+      "top_k": 10,
+      "num_prompts": 150,
+      "num_valid": 133,
+      "syntax_validity_rate": 88.67,
+      "error_counts": {
+        "indentation_error": 5,
+        "unclosed_delimiter": 9,
+        "invalid_syntax": 3,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 3.33,
+        "unclosed_delimiter": 6.0,
+        "invalid_syntax": 2.0,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 90.0,
+        "data_structures": 86.67,
+        "math": 90.0,
+        "recursion": 86.67,
+        "string_list_manipulation": 90.0
+      }
+    },
+    {
+      "temperature": 0.2,
+      "top_k": 40,
+      "num_prompts": 150,
+      "num_valid": 121,
+      "syntax_validity_rate": 80.67,
+      "error_counts": {
+        "indentation_error": 11,
+        "unclosed_delimiter": 9,
+        "invalid_syntax": 9,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 7.33,
+        "unclosed_delimiter": 6.0,
+        "invalid_syntax": 6.0,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 80.0,
+        "data_structures": 66.67,
+        "math": 90.0,
+        "recursion": 70.0,
+        "string_list_manipulation": 96.67
+      }
+    },
+    {
+      "temperature": 0.2,
+      "top_k": 100,
+      "num_prompts": 150,
+      "num_valid": 129,
+      "syntax_validity_rate": 86.0,
+      "error_counts": {
+        "indentation_error": 10,
+        "unclosed_delimiter": 9,
+        "invalid_syntax": 2,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 6.67,
+        "unclosed_delimiter": 6.0,
+        "invalid_syntax": 1.33,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 80.0,
+        "data_structures": 83.33,
+        "math": 96.67,
+        "recursion": 76.67,
+        "string_list_manipulation": 93.33
+      }
+    },
+    {
+      "temperature": 0.5,
+      "top_k": 10,
+      "num_prompts": 150,
+      "num_valid": 123,
+      "syntax_validity_rate": 82.0,
+      "error_counts": {
+        "indentation_error": 9,
+        "unclosed_delimiter": 9,
+        "invalid_syntax": 9,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 6.0,
+        "unclosed_delimiter": 6.0,
+        "invalid_syntax": 6.0,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 73.33,
+        "data_structures": 80.0,
+        "math": 93.33,
+        "recursion": 80.0,
+        "string_list_manipulation": 83.33
+      }
+    },
+    {
+      "temperature": 0.5,
+      "top_k": 40,
+      "num_prompts": 150,
+      "num_valid": 136,
+      "syntax_validity_rate": 90.67,
+      "error_counts": {
+        "indentation_error": 3,
+        "unclosed_delimiter": 7,
+        "invalid_syntax": 4,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 2.0,
+        "unclosed_delimiter": 4.67,
+        "invalid_syntax": 2.67,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 80.0,
+        "data_structures": 90.0,
+        "math": 96.67,
+        "recursion": 86.67,
+        "string_list_manipulation": 100.0
+      }
+    },
+    {
+      "temperature": 0.5,
+      "top_k": 100,
+      "num_prompts": 150,
+      "num_valid": 127,
+      "syntax_validity_rate": 84.67,
+      "error_counts": {
+        "indentation_error": 7,
+        "unclosed_delimiter": 10,
+        "invalid_syntax": 6,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 4.67,
+        "unclosed_delimiter": 6.67,
+        "invalid_syntax": 4.0,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 86.67,
+        "data_structures": 73.33,
+        "math": 90.0,
+        "recursion": 86.67,
+        "string_list_manipulation": 86.67
+      }
+    },
+    {
+      "temperature": 0.8,
+      "top_k": 10,
+      "num_prompts": 150,
+      "num_valid": 116,
+      "syntax_validity_rate": 77.33,
+      "error_counts": {
+        "indentation_error": 14,
+        "unclosed_delimiter": 12,
+        "invalid_syntax": 8,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 9.33,
+        "unclosed_delimiter": 8.0,
+        "invalid_syntax": 5.33,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 70.0,
+        "data_structures": 60.0,
+        "math": 86.67,
+        "recursion": 83.33,
+        "string_list_manipulation": 86.67
+      }
+    },
+    {
+      "temperature": 0.8,
+      "top_k": 40,
+      "num_prompts": 150,
+      "num_valid": 108,
+      "syntax_validity_rate": 72.0,
+      "error_counts": {
+        "indentation_error": 14,
+        "unclosed_delimiter": 11,
+        "invalid_syntax": 17,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 9.33,
+        "unclosed_delimiter": 7.33,
+        "invalid_syntax": 11.33,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 76.67,
+        "data_structures": 60.0,
+        "math": 80.0,
+        "recursion": 80.0,
+        "string_list_manipulation": 63.33
+      }
+    },
+    {
+      "temperature": 0.8,
+      "top_k": 100,
+      "num_prompts": 150,
+      "num_valid": 121,
+      "syntax_validity_rate": 80.67,
+      "error_counts": {
+        "indentation_error": 3,
+        "unclosed_delimiter": 16,
+        "invalid_syntax": 10,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 2.0,
+        "unclosed_delimiter": 10.67,
+        "invalid_syntax": 6.67,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 76.67,
+        "data_structures": 80.0,
+        "math": 86.67,
+        "recursion": 80.0,
+        "string_list_manipulation": 80.0
+      }
+    },
+    {
+      "temperature": 1.0,
+      "top_k": 10,
+      "num_prompts": 150,
+      "num_valid": 112,
+      "syntax_validity_rate": 74.67,
+      "error_counts": {
+        "indentation_error": 8,
+        "unclosed_delimiter": 15,
+        "invalid_syntax": 14,
+        "empty_or_truncated": 1
+      },
+      "error_rates": {
+        "indentation_error": 5.33,
+        "unclosed_delimiter": 10.0,
+        "invalid_syntax": 9.33,
+        "empty_or_truncated": 0.67
+      },
+      "per_category_validity": {
+        "algorithms": 76.67,
+        "data_structures": 73.33,
+        "math": 73.33,
+        "recursion": 80.0,
+        "string_list_manipulation": 70.0
+      }
+    },
+    {
+      "temperature": 1.0,
+      "top_k": 40,
+      "num_prompts": 150,
+      "num_valid": 102,
+      "syntax_validity_rate": 68.0,
+      "error_counts": {
+        "indentation_error": 10,
+        "unclosed_delimiter": 14,
+        "invalid_syntax": 24,
+        "empty_or_truncated": 0
+      },
+      "error_rates": {
+        "indentation_error": 6.67,
+        "unclosed_delimiter": 9.33,
+        "invalid_syntax": 16.0,
+        "empty_or_truncated": 0.0
+      },
+      "per_category_validity": {
+        "algorithms": 73.33,
+        "data_structures": 46.67,
+        "math": 80.0,
+        "recursion": 60.0,
+        "string_list_manipulation": 80.0
+      }
+    },
+    {
+      "temperature": 1.0,
+      "top_k": 100,
+      "num_prompts": 150,
+      "num_valid": 88,
+      "syntax_validity_rate": 58.67,
+      "error_counts": {
+        "indentation_error": 12,
+        "unclosed_delimiter": 23,
+        "invalid_syntax": 26,
+        "empty_or_truncated": 1
+      },
+      "error_rates": {
+        "indentation_error": 8.0,
+        "unclosed_delimiter": 15.33,
+        "invalid_syntax": 17.33,
+        "empty_or_truncated": 0.67
+      },
+      "per_category_validity": {
+        "algorithms": 50.0,
+        "data_structures": 43.33,
+        "math": 66.67,
+        "recursion": 60.0,
+        "string_list_manipulation": 73.33
+      }
+    }
+  ]
+}

@@ -1,21 +1,51 @@
-# Python
+# Python bytecode & cache
 __pycache__/
 *.py[cod]
 *$py.class
 *.egg-info/
-.pytest_cache/
+dist/
+build/
+
+# Virtual environments
 .venv/
 venv/
+env/
+ENV/
+
+# Jupyter & Colab checkpoints
 .ipynb_checkpoints/
+*.zip
 
-# Artifacts / checkpoints / generated caches
-*.pt
+# Large datasets & raw corpus files
+agent_code_input.txt
+*.txt
+!requirements.txt
+data/
+*.parquet
+*.arrow
+
+# Heavy model weights & binary tensor dumps (keep JSON/CSV results)
 *.pth
-results/
-!results/.gitkeep
-artifacts/
-tokens_dataset.pt
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.h5
+checkpoints/
+weights/
 
-# OS
+# Tokenizers binary caches (keep small JSON tokenizer if needed, ignore large caches)
+*.tiktoken
+
+# Logs & experiment trackers
+wandb/
+mlruns/
+logs/
+*.log
+
+# OS & IDE files
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
