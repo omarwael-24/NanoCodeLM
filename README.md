@@ -1,6 +1,6 @@
 # AgentCraftGPT
 
-AgentCraftGPT is a ~30M-parameter causal language model implemented from scratch in PyTorch and trained on a 4.25M-token Python code corpus (`agent_code_input.txt`, 18,612 unique task-solution programs, 11.21 MB UTF-8). This repository refactors an initial Colab prototype (`Agent_Craft_GPT.ipynb`) into a modular codebase to test two controlled research questions: (1) how modern Llama-style architectural components (RoPE, RMSNorm, SwiGLU) compare against a GPT-2 baseline at a matched ~30M parameter budget, and (2) whether replacing GPT-2's 50,257-token vocabulary with a domain-specific 8,192-token Python BPE tokenizer and reallocating the freed embedding parameters into deeper/wider Transformer blocks improves Bits-Per-Byte (BPB) and downstream Python syntax validity.
+AgentCraftGPT is a ~30M-parameter causal language model implemented from scratch in PyTorch and trained on a 4.25M-token Python code corpus. This repository refactors an initial Colab prototype (`Agent_Craft_GPT.ipynb`) into a modular codebase to test two controlled research questions: (1) how modern Llama-style architectural components (RoPE, RMSNorm, SwiGLU) compare against a GPT-2 baseline at a matched ~30M parameter budget, and (2) whether replacing GPT-2's 50,257-token vocabulary with a domain-specific 8,192-token Python BPE tokenizer and reallocating the freed embedding parameters into deeper/wider Transformer blocks improves Bits-Per-Byte (BPB) and downstream Python syntax validity.
 
 ## Why This Study (Motivation & v1 Engineering Fixes)
 
